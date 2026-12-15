@@ -67,9 +67,9 @@ window.PORTFOLIO_I18N = {
     // Home — Tab 2: Experiências
     "home.exp.c1.date": "Jan/2025 - Atualmente",
     "home.exp.c1.badge": "UX/UI DESIGNER JR",
-    "home.exp.c2.date": "Jun/2024 - Ago/2024",
+    "home.exp.c2.date": "Jun - Ago/2024",
     "home.exp.c2.badge": "VOLUNTARIADO",
-    "home.exp.c3.date": "Jan/2024 - Ago/2024",
+    "home.exp.c3.date": "Jan - Ago/2024",
     "home.exp.c3.badge": "VOLUNTARIADO",
 
     // Home — Tab 3: Formação
@@ -339,9 +339,9 @@ window.PORTFOLIO_I18N = {
     // Home — Tab 2: Experiências
     "home.exp.c1.date": "Jan/2025 - Present",
     "home.exp.c1.badge": "JR UX/UI DESIGNER",
-    "home.exp.c2.date": "Jun/2024 - Aug/2024",
+    "home.exp.c2.date": "Jun - Aug/2024",
     "home.exp.c2.badge": "VOLUNTEER",
-    "home.exp.c3.date": "Jan/2024 - Aug/2024",
+    "home.exp.c3.date": "Jan - Aug/2024",
     "home.exp.c3.badge": "VOLUNTEER",
 
     // Home — Tab 3: Formação
