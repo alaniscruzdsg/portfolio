@@ -20,6 +20,12 @@ window.PORTFOLIO_I18N = {
     "footer.resumeTitle": "Currículo",
     "footer.resumeDesc": "Ver meu resumo",
 
+    // Page Titles (<title>)
+    "page.title.home": "Alanis Cruz | Product Designer",
+    "page.title.contest": "Simplificação das Contestações Pendentes — Alanis Cruz",
+    "page.title.dotds": "Criação da v.2 de um Design System escalável — Alanis Cruz",
+    "page.title.flutour": "FluTour — Conexão entre turistas e o Norte Fluminense — Alanis Cruz",
+
     // Home — Hero
     "home.hero.greeting": 'Olá! <span class="hero-wave" aria-hidden="true">👋</span> Me chamo Alanis Cruz',
     "home.hero.title": "Product Designer entre pessoas, negócio e tecnologia.",
@@ -286,16 +292,22 @@ window.PORTFOLIO_I18N = {
     "footer.resumeTitle": "Resume",
     "footer.resumeDesc": "View my resume",
 
+    // Page Titles (<title>)
+    "page.title.home": "Alanis Cruz | Product Designer",
+    "page.title.contest": "Simplifying Pending Chargebacks — Alanis Cruz",
+    "page.title.dotds": "Building v.2 of a Scalable Design System — Alanis Cruz",
+    "page.title.flutour": "FluTour — Connecting Tourists and Norte Fluminense — Alanis Cruz",
+
     // Home — Hero
     "home.hero.greeting": 'Hi! <span class="hero-wave" aria-hidden="true">👋</span> I\'m Alanis Cruz',
-    "home.hero.title": "Product Designer at the intersection of people, business, and technology.",
+    "home.hero.title": "Product Designer between people, business, and technology.",
     "home.hero.subtitle": 'Currently at <strong class="hero-company">ConectCar</strong>. Evolving scalable products and systems powered by data, human behavior, and AI.',
 
     // Home — Projects
     "home.projects.heading": "Selected projects",
     "home.p1.tag": "B2B",
-    "home.p1.title": "SIMPLIFYING PENDING DISPUTES IN A B2B PORTAL",
-    "home.p1.desc": "3-day redesign of the product's most accessed B2B journey, leading two designers and leveraging usage data and AI to unblock the dispute resolution flow.",
+    "home.p1.title": "SIMPLIFYING PENDING CHARGEBACKS IN A B2B PORTAL",
+    "home.p1.desc": "3-day redesign of the product's most accessed B2B journey, leading two designers and leveraging usage data and AI to unblock the chargeback resolution flow.",
     "home.p1.m1": "daily sessions",
     "home.p1.m2": "average time",
     "home.p1.m3": "dead clicks",
@@ -322,7 +334,7 @@ window.PORTFOLIO_I18N = {
     "home.about.heading": 'Exploring design and its full <span class="text-brand">potential.</span>',
     "home.about.p1": "Product Designer experienced in end-to-end digital product work, combining research, data analysis, and business vision.",
     "home.about.p2": "At ConectCar, I work across B2C and B2B products, lead Design System and Design Ops management, and integrate Claude via Figma MCP into handoff, UX/UI, and Ops workflows. Previously, in agile teams at SouJunior Labs and Pipoca Ágil, I worked from discovery to handoff alongside developers and PMs, learning to negotiate scope and turn technical constraints into effortless products.",
-    "home.about.p3": "Currently immersed in the intersection of business, data, and AI—and what all of that means for people who design.",
+    "home.about.p3": "Currently immersed in the intersection of business, data, and AI, and what all of that means for people who design.",
 
     // Home — Tab 2: Experiências
     "home.exp.c1.date": "Jan/2025 - Present",
@@ -375,14 +387,14 @@ window.PORTFOLIO_I18N = {
 
     // Case — Contestações Pendentes
     "contest.hero.title": "B2B Portal",
-    "contest.hero.subtitle": "Simplifying Pending Disputes in a B2B Portal",
+    "contest.hero.subtitle": "Simplifying Pending Chargebacks in a B2B Portal",
     "contest.meta.duration": "3 days",
     "contest.meta.r1": "Rebuild the journey's UX",
     "contest.meta.r2": "Lead a lean Design and Product team toward better improvements",
     "contest.meta.r3": "Identify usability gaps",
     "contest.meta.r4": "Short-term problem solving",
-    "contest.ctx.p1": 'Pending Disputes is one of the most accessed journeys in a B2B platform where partner parking lots—such as malls and commercial centers—manage toll-tag billing disputes. Each dispute remains open for <strong class="case-semibold">up to 10 days</strong> before expiring.',
-    "contest.ctx.p2": 'When usability blocks the partner and a dispute expires without a response, the business impact is twofold: <strong class="case-semibold">support ticket volume increases</strong> and the <strong class="case-semibold">amount stays with the partner</strong>, leaving the end customer out.',
+    "contest.ctx.p1": 'Pending Chargebacks is one of the most accessed journeys in a B2B platform where partner parking lots—such as malls and commercial centers—manage toll-tag billing chargebacks. Each chargeback remains open for <strong class="case-semibold">up to 10 days</strong> before expiring.',
+    "contest.ctx.p2": 'When usability blocks the partner and a chargeback expires without a response, the business impact is twofold: <strong class="case-semibold">support ticket volume increases</strong> and the <strong class="case-semibold">amount stays with the partner</strong>, leaving the end customer out.',
     "contest.ctx.p3": 'Faced with a critical request and a <strong class="case-semibold">3-day</strong> deadline, I stepped up to lead a task force with <strong class="case-semibold">2 other designers</strong> to unblock the portal\'s most accessed journey.',
     "contest.res.intro": "Using Microsoft Clarity, I compared the previous version (11 days in production) against the new one (35 days). Since the periods differed in length, I compared sessions by daily average. The numbers show more partners returning to the journey and completing the main action with less effort.",
     "contest.res.s1": "more daily sessions",
@@ -396,7 +408,7 @@ window.PORTFOLIO_I18N = {
     "contest.prob.h2": "Poorly placed action fields",
     "contest.prob.b2": 'Bulk action fields were cramped and the table broke on less responsive screens. On top of that, this version lacked the individual handling flow—the mode used by <strong class="case-semibold">90% of partners</strong>.',
     "contest.prob.h3": "Confusion navigating the flow",
-    "contest.prob.b3": "Users struggled to understand how to handle pending disputes, since the primary action stayed hidden until they discovered the horizontal scroll. This frequently led to frustration and journey abandonment.",
+    "contest.prob.b3": "Users struggled to understand how to handle pending chargebacks, since the primary action stayed hidden until they discovered the horizontal scroll. This frequently led to frustration and journey abandonment.",
     "contest.exec.p1": 'With the problems mapped, I built a reference inventory focused on management tools that handle high-density tables. Two patterns guided the solution: <strong class="case-semibold">a side drawer</strong> to inspect an item without leaving the list, and <strong class="case-semibold">screen expansion</strong> to gain breathing room for reading.',
     "contest.exec.sub1": "Bulk mode",
     "contest.exec.p2": "The first challenge was bulk mode, the most complex part of the journey. Some partners still relied on it, and handling needed to happen inline to support sequential actions. I explored two directions: action fields directly in the row, or expandable rows. I went with expandable rows because they provided proper room for input fields—fixing one of the core pain points of the previous version.",
@@ -406,17 +418,17 @@ window.PORTFOLIO_I18N = {
     "contest.show.title": "MORE FOCUS ON ACTION, LESS TIME IN THE TABLE",
     "contest.show.subtitle": "After this entire process, the final proposal was presented and shipped to production for users.",
     "contest.show.r1.title": "DIFFERENT WORK MODES",
-    "contest.show.r1.desc": "Individual mode is back and pre-selected by default. Bulk mode remains available for partners handling multiple disputes at once.",
+    "contest.show.r1.desc": "Individual mode is back and pre-selected by default. Bulk mode remains available for partners handling multiple chargebacks at once.",
     "contest.show.r2.title": "CUSTOM COLUMNS",
     "contest.show.r2.desc": "Users have full freedom to add and remove whichever columns they need to fit their workflow.",
     "contest.show.r3.title": "SCREEN EXPANSION",
     "contest.show.r3.desc": "Gives operators control on smaller or less responsive screens, eliminating excessive scrolling.",
     "contest.show.r4.title": "FOCUSED HANDLING",
-    "contest.show.r4.desc": "Lets users review dispute details without ever leaving the main list.",
+    "contest.show.r4.desc": "Lets users review chargeback details without ever leaving the main list.",
     "contest.learn.intro": "This project taught me how to deliver under tight deadlines without sacrificing quality. It also strengthened my experience leading other designers—teaching me to delegate tasks more effectively, follow and understand their reasoning, and bring their solutions together into a concrete deliverable.",
     "contest.learn.lead": "Because this was a top-down request with a 3-day deadline, a few steps had to be left out. With more time, I would:",
     "contest.learn.b1": "Speak directly with partners or the support team to hear their biggest journey pain points in their own words and validate the newly proposed features.",
-    "contest.learn.b2": "Also track completion rates, error scenarios, and how many disputes expire unhandled after 10 days using Google Analytics.",
+    "contest.learn.b2": "Also track completion rates, error scenarios, and how many chargebacks expire unhandled after 10 days using Google Analytics.",
     "contest.learn.b3": "Go deeper into session recordings and heatmaps to understand the remaining 19.83% of dead clicks.",
 
     // Case — FluTour
