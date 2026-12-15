@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alanis Cruz | Product Designer</title>
+  <meta name="description" content="Alanis Cruz é uma Product Designer focada em pessoas, IA e tecnologia." />
+  <meta property="og:title" content="Alanis Cruz | Product Designer" />
+  <meta property="og:description" content="Alanis Cruz é uma Product Designer focada em pessoas, IA e tecnologia." />
+  <meta property="og:image" content="https://framerusercontent.com/images/QCdjMGEtQsgtxJFDBSwjsTqlEg.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="https://framerusercontent.com/images/gW1JgWqNj83YfCRKenhcsapZmk8.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Top Navigation (Figma: Header [465:72]) -->
+  <header class="site-header">
+    <nav class="header" aria-label="Navegação principal">
+      <a href="#top" class="header-btn" aria-label="Voltar ao topo">AC</a>
+
+      <div class="header-body">
+        <a href="#projects" class="header-link" data-i18n="nav.projects">Projetos</a>
+        <a href="#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+        <a href="#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+        <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+      </div>
+
+      <div class="header-lang" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="header-link header-lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="header-link header-lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+
+      <button class="nav-mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-mobile-toggle>
+        <i data-feather="menu" aria-hidden="true"></i>
+      </button>
+
+      <a href="mailto:alanisqcruz@gmail.com" class="btn nav-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
+        <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
+        <span class="btn__label nav-mail-label" data-i18n="nav.copy">Copiar?</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="#projects" class="header-link" data-i18n="nav.projects">Projetos</a>
+    <a href="#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+    <a href="#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+    <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section (Figma: hero [497:9217]) -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-stage">
+          <!-- Floating Designer Photo Profile (Figma: 497:9228) -->
+          <div class="hero-avatar-pin" aria-hidden="true">
+            <img
+              class="hero-avatar-img"
+              src="assets/images/hero-avatar.png"
+              alt="Alanis Cruz"
+              width="60"
+              height="60"
+            />
+          </div>
+
+          <div class="hero-content">
+            <p class="hero-greeting" data-i18n-html="home.hero.greeting">
+              Olá! <span class="hero-wave" aria-hidden="true">👋</span> Me chamo Alanis Cruz
+            </p>
+            <h1 class="hero-title" data-i18n="home.hero.title">
+              Product Designer entre pessoas, negócio e tecnologia.
+            </h1>
+            <p class="hero-subtitle" data-i18n-html="home.hero.subtitle">
+              Atualmente na <strong class="hero-company">ConectCar</strong>. Evoluindo produtos e sistemas escaláveis com apoio de dados, comportamento humano e IA.
+            </p>
+          </div>
+
+          <!-- Floating Designer Mouse Badge (Figma: 497:9223) -->
+          <div class="hero-cursor-badge" aria-hidden="true">
+            <span class="hero-cursor-pill">Product Design</span>
+            <img
+              class="hero-cursor-arrow"
+              src="assets/icons/hero-cursor.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Geometric Shapes Divider Strip (Figma: 497:9413) -->
+    <div class="shapes-strip" aria-hidden="true">
+      <div class="container">
+        <div class="shapes-row">
+          <!-- Repeating Rounded Triangle, Circle, Rounded Square (16 shapes, 56x56) -->
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><g transform="translate(2.465 4.944)"><path d="M47.0718 51.0557H3.99244C1.01891 51.0557 -0.900539 47.9265 0.429264 45.2669L21.9571 2.21114C23.4312 -0.73705 27.6384 -0.737047 29.1125 2.21115L50.6404 45.2669C51.9702 47.9265 50.0453 51.0557 47.0718 51.0557Z" /></g></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><circle cx="28" cy="28" r="28" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><rect width="56" height="56" rx="4" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><g transform="translate(2.465 4.944)"><path d="M47.0718 51.0557H3.99244C1.01891 51.0557 -0.900539 47.9265 0.429264 45.2669L21.9571 2.21114C23.4312 -0.73705 27.6384 -0.737047 29.1125 2.21115L50.6404 45.2669C51.9702 47.9265 50.0453 51.0557 47.0718 51.0557Z" /></g></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><circle cx="28" cy="28" r="28" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><rect width="56" height="56" rx="4" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><g transform="translate(2.465 4.944)"><path d="M47.0718 51.0557H3.99244C1.01891 51.0557 -0.900539 47.9265 0.429264 45.2669L21.9571 2.21114C23.4312 -0.73705 27.6384 -0.737047 29.1125 2.21115L50.6404 45.2669C51.9702 47.9265 50.0453 51.0557 47.0718 51.0557Z" /></g></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><circle cx="28" cy="28" r="28" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><rect width="56" height="56" rx="4" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><g transform="translate(2.465 4.944)"><path d="M47.0718 51.0557H3.99244C1.01891 51.0557 -0.900539 47.9265 0.429264 45.2669L21.9571 2.21114C23.4312 -0.73705 27.6384 -0.737047 29.1125 2.21115L50.6404 45.2669C51.9702 47.9265 50.0453 51.0557 47.0718 51.0557Z" /></g></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><circle cx="28" cy="28" r="28" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><rect width="56" height="56" rx="4" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><g transform="translate(2.465 4.944)"><path d="M47.0718 51.0557H3.99244C1.01891 51.0557 -0.900539 47.9265 0.429264 45.2669L21.9571 2.21114C23.4312 -0.73705 27.6384 -0.737047 29.1125 2.21115L50.6404 45.2669C51.9702 47.9265 50.0453 51.0557 47.0718 51.0557Z" /></g></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><circle cx="28" cy="28" r="28" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><rect width="56" height="56" rx="4" /></svg>
+          <svg class="shape-item" viewBox="0 0 56 56" fill="currentColor"><g transform="translate(2.465 4.944)"><path d="M47.0718 51.0557H3.99244C1.01891 51.0557 -0.900539 47.9265 0.429264 45.2669L21.9571 2.21114C23.4312 -0.73705 27.6384 -0.737047 29.1125 2.21115L50.6404 45.2669C51.9702 47.9265 50.0453 51.0557 47.0718 51.0557Z" /></g></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Selected Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="home.projects.heading">Projetos selecionados</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="projects-list">
+          <!-- Card 1: Contestações Pendentes -->
+          <a href="contestacoes.html" class="project-card reveal reveal--left">
+            <div class="project-body">
+              <span class="project-tag" data-i18n="home.p1.tag">B2B</span>
+              <h3 class="project-title" data-i18n="home.p1.title">SIMPLIFICAÇÃO DAS CONTESTAÇÕES PENDENTES EM PORTAL B2B</h3>
+              <p class="project-desc" data-i18n="home.p1.desc">
+                Redesign da jornada B2B mais acessada do produto em 3 dias, liderando dois designers e usando dados de uso e IA para destravar o fluxo de contestações.
+              </p>
+              <div class="project-metrics">
+                <div>
+                  <p class="metric-value">14x</p>
+                  <p class="metric-label" data-i18n="home.p1.m1">sessões por dia</p>
+                </div>
+                <div>
+                  <p class="metric-value">-43%</p>
+                  <p class="metric-label" data-i18n="home.p1.m2">no tempo médio</p>
+                </div>
+                <div>
+                  <p class="metric-value">-40%</p>
+                  <p class="metric-label" data-i18n="home.p1.m3">de cliques mortos</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-media">
+              <img
+                src="https://framerusercontent.com/images/PatkQcgJdmlIG2uwYcacUQYsTGo.png?width=634&height=571"
+                alt="Interface da tabela de Contestações Pendentes"
+                loading="lazy"
+              />
+            </div>
+          </a>
+
+          <!-- Card 2: DotDS v.2 -->
+          <a href="dotds.html" class="project-card project-card--right reveal reveal--right">
+            <div class="project-body">
+              <span class="project-tag" data-i18n="home.p2.tag">DESIGN SYSTEM &amp; OPS</span>
+              <h3 class="project-title" data-i18n="home.p2.title">CRIAÇÃO DA V.2 DE UM DESIGN SYSTEM ESCALÁVEL MULTI-PRODUTO</h3>
+              <p class="project-desc" data-i18n="home.p2.desc">
+                Reestruturação do Design System multiproduto com tokens semânticos, templates e governança mensal (DSync), acelerando entregas e consistência entre squads e desenvolvimento.
+              </p>
+              <div class="project-metrics">
+                <div>
+                  <p class="metric-value">-40%</p>
+                  <p class="metric-label" data-i18n="home.p2.m1">no tempo de entrega</p>
+                </div>
+                <div>
+                  <p class="metric-value">87%</p>
+                  <p class="metric-label" data-i18n="home.p2.m2">na taxa de adoção</p>
+                </div>
+                <div>
+                  <p class="metric-value">-70%</p>
+                  <p class="metric-label" data-i18n="home.p2.m3">de componentes redundantes</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-media">
+              <img
+                src="https://framerusercontent.com/images/areFI81lBMWLZDXSPTk7w5xz4Y.png?width=1269&height=1143"
+                alt="Mockup desktop e mobile do Design System DotDS v.2"
+                loading="lazy"
+              />
+            </div>
+          </a>
+
+          <!-- Card 3: FluTour (alternating image left) -->
+          <a href="flutour.html" class="project-card project-card--media-left reveal reveal--left">
+            <div class="project-body">
+              <span class="project-tag" data-i18n="home.p3.tag">HACKATHON</span>
+              <h3 class="project-title" data-i18n="home.p3.title">CONECTANDO TURISTAS E DESTINOS DO NORTE FLUMINENSE</h3>
+              <p class="project-desc" data-i18n="home.p3.desc">
+                App conceitual criado em 72h no HackAçu para conectar turistas a destinos e comércios locais do Norte Fluminense por meio de curadoria personalizada.
+              </p>
+              <div class="project-metrics project-metrics--single">
+                <div>
+                  <p class="metric-value" data-i18n="home.p3.m1val">2º lugar</p>
+                  <p class="metric-label" data-i18n="home.p3.m1">entre 124 soluções.</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-media">
+              <img
+                src="https://framerusercontent.com/images/ovIhUjwQGFA226CUrUolUeh5ov8.png?width=1102&height=1142"
+                alt="Telas do aplicativo FluTour"
+                loading="lazy"
+              />
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <!-- Photos About Component (Figma: photos about [374:7982]) -->
+        <div class="photo-strip reveal reveal--down">
+          <div class="photo-strip-item">
+            <img
+              src="assets/images/about-1.png"
+              alt="Pôr do sol na praia"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-strip-item">
+            <img
+              src="assets/images/about-2.png"
+              alt="Alanis Cruz ao ar livre"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-strip-item">
+            <img
+              src="assets/images/about-3.png"
+              alt="Retrato de Alanis Cruz à luz do sol"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-strip-item">
+            <img
+              src="assets/images/about-4.png"
+              alt="Cachoeira em meio à natureza"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- Pill Tabs -->
+        <div class="tabs-nav-wrap">
+          <div class="tabs-nav" role="tablist" aria-label="Informações sobre Alanis Cruz">
+            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab-target="sobre" data-i18n="home.tabs.about">
+              Sobre mim
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="experiencias" data-i18n="home.tabs.experience">
+              Experiências
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="formacao" data-i18n="home.tabs.education">
+              Formação
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Sobre mim -->
+        <div class="tab-panel is-active" role="tabpanel" data-tab-panel="sobre">
+          <div class="sobre-grid">
+            <h2 class="sobre-heading" data-i18n-html="home.about.heading">
+              Explorando o design e todo o seu <span class="text-brand">potencial.</span>
+            </h2>
+            <div class="sobre-copy">
+              <p data-i18n="home.about.p1">
+                Product Designer com experiência na atuação de ponta a ponta em produtos digitais, unindo pesquisa, análise de dados e visão de negócio.
+              </p>
+              <p data-i18n="home.about.p2">
+                Na ConectCar, atuo nos produtos B2C e B2B da empresa, lidero a gestão do Design System e Design Ops e integro Claude via Figma MCP nos processos de handoff, UX/UI e Ops. Antes disso, em times ágeis na SouJunior Labs e no Pipoca Ágil, atuei do zero ao handoff ao lado de devs e PMs, onde aprendi a negociar escopo e transformar restrições técnicas em produtos fáceis de usar.
+              </p>
+              <p data-i18n="home.about.p3">
+                Atualmente imersa na interseção entre negócio, dados e IA, e no que tudo isso significa pra quem faz design.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Experiências -->
+        <div class="tab-panel" role="tabpanel" data-tab-panel="experiencias">
+          <div class="timeline-desktop">
+            <div class="timeline-rail" aria-hidden="true"></div>
+            <div class="timeline-grid">
+              <!-- ConectCar -->
+              <div class="timeline-node">
+                <div class="timeline-top">
+                  <img
+                    class="timeline-pin"
+                    src="https://framerusercontent.com/images/DekgnOli76M2hwO7vmFIX2hnr2k.png?width=360&height=631"
+                    alt="Logo ConectCar"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="timeline-bottom">
+                  <div class="timeline-info">
+                    <h3 class="timeline-company">ConectCar</h3>
+                    <p class="timeline-date" data-i18n="home.exp.c1.date">Jan/2025 - Atualmente</p>
+                    <span class="timeline-badge" data-i18n="home.exp.c1.badge">UX/UI DESIGNER JR</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pipoca Ágil -->
+              <div class="timeline-node">
+                <div class="timeline-top">
+                  <div class="timeline-info">
+                    <h3 class="timeline-company">Pipoca Ágil</h3>
+                    <p class="timeline-date" data-i18n="home.exp.c2.date">Jun/2024 - Ago/2024</p>
+                    <span class="timeline-badge" data-i18n="home.exp.c2.badge">VOLUNTARIADO</span>
+                  </div>
+                </div>
+                <div class="timeline-bottom">
+                  <img
+                    class="timeline-pin"
+                    src="https://framerusercontent.com/images/zoYBHvOCSXR607mdkF2o0U68RmM.png?width=360&height=631"
+                    alt="Logo Pipoca Ágil"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <!-- SouJunior Labs -->
+              <div class="timeline-node">
+                <div class="timeline-top">
+                  <img
+                    class="timeline-pin"
+                    src="https://framerusercontent.com/images/9IOuUudIOoMJLiAoVpYAZ6i0tzo.png?width=360&height=631"
+                    alt="Logo SouJunior Labs"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="timeline-bottom">
+                  <div class="timeline-info">
+                    <h3 class="timeline-company">SouJunior Labs</h3>
+                    <p class="timeline-date" data-i18n="home.exp.c3.date">Jan/2024 - Ago/2024</p>
+                    <span class="timeline-badge" data-i18n="home.exp.c3.badge">VOLUNTARIADO</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Formação -->
+        <div class="tab-panel" role="tabpanel" data-tab-panel="formacao">
+          <p class="formacao-intro" data-i18n-html="home.edu.intro">
+            Já realizei vários cursos, porém, <strong class="formacao-intro-highlight">esses são os quais mais impactam no meu trabalho.</strong>
+          </p>
+
+          <div class="formacao-grid">
+            <article class="formacao-card">
+              <div class="formacao-logo">
+                <img src="assets/logos/uniso.jpg" alt="Logo Universidade de Sorocaba" loading="lazy" />
+              </div>
+              <h3 class="formacao-title" data-i18n="home.edu.c1.title">Design</h3>
+              <p class="formacao-meta" data-i18n="home.edu.c1.meta">2024 - 2028 | Universidade de Sorocaba</p>
+              <p class="formacao-desc" data-i18n="home.edu.c1.desc">
+                Graduação com visão macro de Design: estratégia, história, comportamento humano e tecnologia aplicados.
+              </p>
+            </article>
+
+            <article class="formacao-card">
+              <div class="formacao-logo">
+                <img src="assets/logos/ebac.png" alt="Logo EBAC" loading="lazy" />
+              </div>
+              <h3 class="formacao-title" data-i18n="home.edu.c2.title">Profissão UX/UI</h3>
+              <p class="formacao-meta" data-i18n="home.edu.c2.meta">2023 | EBAC</p>
+              <p class="formacao-desc" data-i18n="home.edu.c2.desc">
+                Curso profissionalizante com processo ponta a ponta: pesquisa, prototipagem e entrega de produtos.
+              </p>
+            </article>
+
+            <article class="formacao-card">
+              <div class="formacao-logo formacao-logo--full">
+                <img src="assets/logos/design-boost.png" alt="Logo Design Boost" loading="lazy" />
+              </div>
+              <h3 class="formacao-title" data-i18n="home.edu.c3.title">UI Design Estratégico</h3>
+              <p class="formacao-meta" data-i18n="home.edu.c3.meta">2024 | Design Boost</p>
+              <p class="formacao-desc" data-i18n="home.edu.c3.desc">
+                Fundamentos de UI Design: Arquitetura da Informação, Usabilidade e Atomic Design aplicados na prática.
+              </p>
+            </article>
+
+            <article class="formacao-card">
+              <div class="formacao-logo formacao-logo--full">
+                <img src="assets/logos/design-boost.png" alt="Logo Design Boost" loading="lazy" />
+              </div>
+              <h3 class="formacao-title" data-i18n="home.edu.c4.title">Design System Mastery</h3>
+              <p class="formacao-meta" data-i18n="home.edu.c4.meta">2024 | Design Boost</p>
+              <p class="formacao-desc" data-i18n="home.edu.c4.desc">
+                Aprofundamento em Design System: manutenção, governança e aplicabilidade em produtos reais.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section (Sticky Vertical-to-Horizontal Scroll) -->
+    <section id="endorsements" class="endorsements-section">
+      <div class="endorsements-sticky-wrap" data-endorsements-sticky-wrap>
+        <div class="endorsements-sticky" data-endorsements-sticky>
+          <div class="container">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="home.endorsements.heading">O que falam sobre mim</h2>
+              <div class="section-line" aria-hidden="true"></div>
+              <div class="endorsements-controls">
+                <button class="carousel-btn" type="button" aria-label="Depoimento anterior" data-carousel-prev>
+                  <i data-feather="chevron-left" aria-hidden="true"></i>
+                </button>
+                <button class="carousel-btn" type="button" aria-label="Próximo depoimento" data-carousel-next>
+                  <i data-feather="chevron-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="endorsements-viewport">
+              <div class="endorsements-track" data-endorsements-track>
+          <!-- Larissa Marques -->
+          <article class="endorsement-card">
+            <div class="endorsement-quote">
+              <p data-i18n="home.end.1.p1">
+                “A Alanis foi excepcional em seu papel como UX/UI designer durante o nosso projeto no HackAÇU 2024.
+              </p>
+              <p data-i18n="home.end.1.p2">
+                Além de criar uma interface intuitiva e funcional, sua contribuição foi essencial desde a fase de ideação, onde ela trouxe excelentes técnicas de brainstorming que nos ajudaram a definir e refinar a solução. Sua habilidade em unir o design ao processo estratégico fez toda a diferença, e sua colaboração foi decisiva para o sucesso da equipe.
+              </p>
+              <p data-i18n="home.end.1.p3">
+                Uma profissional dedicada e criativa que elevou nosso projeto a outro nível!”
+              </p>
+            </div>
+            <div class="endorsement-author">
+              <img
+                class="endorsement-avatar"
+                src="https://framerusercontent.com/images/aC76XV6lBhU3XnC4JC1iCIpaSs.png?width=800&height=800"
+                alt="Foto de Larissa Marques"
+                loading="lazy"
+              />
+              <div>
+                <p class="endorsement-name">Larissa Marques</p>
+                <p class="endorsement-role" data-i18n="home.end.1.role">Estrategista de mídias sociais @LM Estratégias Digitais</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caio Vitor -->
+          <article class="endorsement-card">
+            <div class="endorsement-quote">
+              <p data-i18n="home.end.2.p1">
+                “Tive a oportunidade de trabalhar com Alanis, durante o HackAçu focado em promover o Ecoturismo no Norte Fluminense, onde nossa equipe conquistou o 2º lugar. Alanis demonstrou habilidades excepcionais em design e UX. Sua expertise em métricas UX, combinada com notável capacidade de ideação e prototipação rápida, foi essencial para nosso projeto.
+              </p>
+              <p data-i18n="home.end.2.p2">
+                Criou interfaces intuitivas e visualmente atraentes, fundamentando cada elemento em dados e melhores práticas de usabilidade. Sua abordagem centrada no usuário e excelentes habilidades de colaboração contribuíram significativamente para o sucesso da nossa equipe no desafio.”
+              </p>
+            </div>
+            <div class="endorsement-author">
+              <img
+                class="endorsement-avatar"
+                src="https://framerusercontent.com/images/BBCom5kUgyLz47zyQhBBm5V4.png?width=800&height=800"
+                alt="Foto de Caio Vitor"
+                loading="lazy"
+              />
+              <div>
+                <p class="endorsement-name">Caio Vitor</p>
+                <p class="endorsement-role" data-i18n="home.end.2.role">Desenvolvedor .NET @Squadyfy</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Luana Fiusa -->
+          <article class="endorsement-card">
+            <div class="endorsement-quote">
+              <p data-i18n="home.end.3.p1">
+                “Tive a oportunidade de fazer alguns trabalhos em parceria com a Alanis durante a faculdade de Design, nos quais ela foi extremamente pró-ativa, realizando pesquisas que foram de grande ajuda, além de sempre estar mais que disposta a aprender novas ferramentas para apoiar o grupo. Uma estudante dedicada e que sempre faz diferença na equipe.”
+              </p>
+            </div>
+            <div class="endorsement-author">
+              <img
+                class="endorsement-avatar"
+                src="https://framerusercontent.com/images/GFSF3xTJBzppa7KjfWnAAAhpbEY.png?width=400&height=400"
+                alt="Foto de Luana Fiusa"
+                loading="lazy"
+              />
+              <div>
+                <p class="endorsement-name">Luana Fiusa</p>
+                <p class="endorsement-role" data-i18n="home.end.3.role">Designer @Ellos Design</p>
+              </div>
+            </div>
+          </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact (Figma: Footer [479:121]) -->
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="footer-box reveal">
+        <div class="footer-content">
+          <p class="footer-subtitle" data-i18n="footer.subtitle">
+            Se sinta livre para mandar mensagem sobre design, tecnologia, negócios e projetos. 🤘
+          </p>
+
+          <a
+            href="mailto:alanisqcruz@gmail.com"
+            class="email-link"
+            data-copy-email="alanisqcruz@gmail.com"
+            title="Clique para copiar o e-mail"
+          >
+            alanisqcruz@gmail.com
+          </a>
+
+          <div class="footer-cards">
+            <!-- Atualize o href abaixo com o link do seu LinkedIn -->
+            <a href="https://www.linkedin.com/in/alaniscruz/" target="_blank" rel="noopener noreferrer" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Linkedin</p>
+                <p class="card-link__desc" data-i18n="footer.linkedinDesc">Vamos nos conectar!</p>
+              </div>
+            </a>
+
+            <!-- Atualize o href abaixo com o link do seu Currículo (Google Drive / PDF) -->
+            <a href="mailto:alanisqcruz@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20Curr%C3%ADculo" class="card-link">
+              <div class="card-link__icons">
+                <img
+                  class="card-link__app-icon"
+                  src="assets/icons/google-drive.svg"
+                  alt=""
+                />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title" data-i18n="footer.resumeTitle">Currículo</p>
+                <p class="card-link__desc" data-i18n="footer.resumeDesc">Ver meu resumo</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <p class="footer-copyright">Copyright © Alanis Cruz 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

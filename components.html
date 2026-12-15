@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Componentes — Alanis Cruz Design System</title>
+  <link rel="icon" type="image/png" href="https://framerusercontent.com/images/gW1JgWqNj83YfCRKenhcsapZmk8.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .ds-page {
+      padding: 64px 0 96px;
+    }
+    .ds-header {
+      margin-bottom: 56px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-default);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .ds-section {
+      margin-bottom: 56px;
+    }
+    .ds-section-title {
+      margin-bottom: 8px;
+    }
+    .ds-section-desc {
+      margin-bottom: 24px;
+    }
+    .ds-board {
+      background: var(--background-foreground);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .ds-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .ds-label {
+      min-width: 170px;
+    }
+  </style>
+</head>
+<body>
+  <main class="ds-page">
+    <div class="container">
+      <header class="ds-header">
+        <div>
+          <h1 class="text-h1">Componentes</h1>
+          <p class="text-body-16-regular">Biblioteca viva sincronizada com o arquivo portfolio-v.2 no Figma.</p>
+        </div>
+        <a href="index.html" class="case-nav-link">← Voltar ao portfólio</a>
+      </header>
+
+      <!-- 00. Button -->
+      <section class="ds-section" id="button">
+        <h2 class="text-h2 ds-section-title">00. Button</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Tokens: <code>--brand-main</code> / <code>--brand-dark</code>, <code>--typography-text-on-brand</code>, <code>--icons-on-brand</code>, <code>desktop/body/16/semibold</code>, padding <code>12px</code>, gap <code>16px</code>, radius <code>999px</code>.
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">DEFAULT / INTERATIVO</span>
+            <button type="button" class="btn">
+              <i data-feather="info" class="btn__icon" aria-hidden="true"></i>
+              <span class="btn__label">button</span>
+              <i data-feather="info" class="btn__icon" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">HOVER (FORÇADO)</span>
+            <button type="button" class="btn is-hover">
+              <i data-feather="info" class="btn__icon" aria-hidden="true"></i>
+              <span class="btn__label">button</span>
+              <i data-feather="info" class="btn__icon" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">VARIAÇÕES DE SLOTS</span>
+
+            <!-- Icon Left + Text -->
+            <button type="button" class="btn">
+              <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
+              <span class="btn__label">Copiar?</span>
+            </button>
+
+            <!-- Text + Icon Right -->
+            <button type="button" class="btn">
+              <span class="btn__label">Ver case</span>
+              <i data-feather="arrow-up-right" class="btn__icon" aria-hidden="true"></i>
+            </button>
+
+            <!-- Text Only -->
+            <button type="button" class="btn">
+              <span class="btn__label">button</span>
+            </button>
+
+            <!-- Icon Only -->
+            <button type="button" class="btn" aria-label="Enviar e-mail">
+              <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01. Header Button -->
+      <section class="ds-section" id="header-button">
+        <h2 class="text-h2 ds-section-title">01. Header Button</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Tokens: <code>--background-foreground</code>, <code>--border-default</code>, <code>desktop/heading/h4</code>, estados <code>--typography-title</code> (default), <code>--brand-main</code> (hover) e <code>--brand-dark</code> (active/clicado), tamanho <code>50×50px</code>.
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">INTERATIVO (CLIQUE)</span>
+            <button type="button" class="header-btn" data-toggle-active aria-pressed="false" aria-label="Alanis Cruz">AC</button>
+          </div>
+
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">ESTADOS FIXOS</span>
+            <span class="header-btn">AC</span>
+            <span class="header-btn is-hover">AC</span>
+            <span class="header-btn is-active">AC</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. Header Link -->
+      <section class="ds-section" id="header-link">
+        <h2 class="text-h2 ds-section-title">02. Header Link</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Tokens: <code>desktop/body/16/semibold</code>, estados <code>--typography-text</code> (default), <code>--brand-main</code> (hover) e <code>--brand-dark</code> (clicked).
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">INTERATIVO (CLIQUE)</span>
+            <button type="button" class="header-link" data-toggle-active aria-pressed="false">link</button>
+          </div>
+
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">ESTADOS FIXOS</span>
+            <span class="header-link">link</span>
+            <span class="header-link is-hover">link</span>
+            <span class="header-link is-clicked">link</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. Header -->
+      <section class="ds-section" id="header">
+        <h2 class="text-h2 ds-section-title">03. Header</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Composição: <code>.header</code> (gap <code>19px</code>) reunindo <code>.header-btn</code> (<code>50×50px</code>), <code>.header-body</code> (padding <code>12px 16px</code>, gap <code>16px</code>) com 4 <code>.header-link</code> e o botão de e-mail (<code>48×48px</code> expansível para <code>Copiar?</code>).
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <nav class="header" aria-label="Exemplo de Header">
+              <button type="button" class="header-btn" data-toggle-active aria-pressed="false" aria-label="Alanis Cruz">AC</button>
+
+              <div class="header-body">
+                <button type="button" class="header-link" data-toggle-active aria-pressed="false">Projetos</button>
+                <button type="button" class="header-link" data-toggle-active aria-pressed="false">Sobre mim</button>
+                <button type="button" class="header-link" data-toggle-active aria-pressed="false">Depoimentos</button>
+                <button type="button" class="header-link" data-toggle-active aria-pressed="false">Currículo</button>
+              </div>
+
+              <a href="mailto:alanisqcruz@gmail.com" class="nav-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
+                <i data-feather="mail" aria-hidden="true"></i>
+                <span class="nav-mail-label">Copiar?</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Card Link -->
+      <section class="ds-section" id="card-link">
+        <h2 class="text-h2 ds-section-title">04. Card Link</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Tokens: <code>--background-default</code>, <code>--border-default</code>, <code>desktop/heading/h3</code> (24px Bold) + <code>desktop/body/16/regular</code>, tamanho <code>192×164px</code>, padding <code>12px</code>, seta Feather <code>32×32px</code> girando para <code>-50°</code> no hover.
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">INTERATIVO (HOVER)</span>
+
+            <a href="#card-link" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Linkedin</p>
+                <p class="card-link__desc">Vamos nos conectar!</p>
+              </div>
+            </a>
+
+            <a href="#card-link" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/google-drive.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Currículo</p>
+                <p class="card-link__desc">Ver meu resumo</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">HOVER (FORÇADO)</span>
+
+            <div class="card-link is-hover">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Linkedin</p>
+                <p class="card-link__desc">Vamos nos conectar!</p>
+              </div>
+            </div>
+
+            <div class="card-link is-hover">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/google-drive.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Currículo</p>
+                <p class="card-link__desc">Ver meu resumo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. Email Link -->
+      <section class="ds-section" id="email-link">
+        <h2 class="text-h2 ds-section-title">05. Email Link</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Tokens: <code>desktop/heading/display</code> (Montserrat Bold 64px, 120%, -0.03px), estados <code>--typography-title</code> (default) e <code>--brand-main</code> (hover). Clique copia o e-mail.
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">INTERATIVO (HOVER / CLIQUE)</span>
+            <a href="mailto:alanisqcruz@gmail.com" class="email-link" data-copy-email="alanisqcruz@gmail.com">alanisqcruz@gmail.com</a>
+          </div>
+
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">HOVER (FORÇADO)</span>
+            <span class="email-link is-hover">alanisqcruz@gmail.com</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Footer -->
+      <section class="ds-section" id="footer">
+        <h2 class="text-h2 ds-section-title">06. Footer</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Composição: <code>.footer-box</code> (<code>--background-foreground</code>, radius <code>24px</code>, min-height <code>700px</code>, padding <code>108px 64px</code>) reunindo <code>desktop/body/18/regular</code>, <code>.email-link</code> (<code>Display 64px</code>), 2 <code>.card-link</code> (gap <code>32px</code>) e copyright em <code>desktop/body/16/regular</code>.
+        </p>
+
+        <div class="footer-box">
+          <div class="footer-content">
+            <p class="footer-subtitle">
+              Se sinta livre para mandar mensagem sobre design, tecnologia, negócios e projetos. 🤘
+            </p>
+            <a href="mailto:alanisqcruz@gmail.com" class="email-link" data-copy-email="alanisqcruz@gmail.com">
+              alanisqcruz@gmail.com
+            </a>
+            <div class="footer-cards">
+              <a href="#footer" class="card-link">
+                <div class="card-link__icons">
+                  <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                  <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+                </div>
+                <div class="card-link__content">
+                  <p class="card-link__title">Linkedin</p>
+                  <p class="card-link__desc">Vamos nos conectar!</p>
+                </div>
+              </a>
+
+              <a href="#footer" class="card-link">
+                <div class="card-link__icons">
+                  <img class="card-link__app-icon" src="assets/icons/google-drive.svg" alt="" />
+                  <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+                </div>
+                <div class="card-link__content">
+                  <p class="card-link__title">Currículo</p>
+                  <p class="card-link__desc">Ver meu resumo</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <p class="footer-copyright">Copyright © Alanis Cruz 2026</p>
+        </div>
+      </section>
+
+      <!-- 07. Cursor Project -->
+      <section class="ds-section" id="cursor-project">
+        <h2 class="text-h2 ds-section-title">07. Cursor Project</h2>
+        <p class="text-body-16-regular ds-section-desc">
+          Tokens: <code>--feedback-proceed</code> (<code>#28008D</code>), <code>--icons-on-feedback</code>, <code>desktop/body/16/semibold</code>, ícone Feather <code>star</code> (<code>24×24px</code>) à esquerda, padding <code>8px 16px</code>, gap <code>8px</code>, radius <code>999px</code>.
+        </p>
+
+        <div class="ds-board">
+          <div class="ds-row">
+            <span class="text-details-12-semibold ds-label">DEFAULT</span>
+            <div class="cursor-project">
+              <i data-feather="star" aria-hidden="true"></i>
+              <span>VER CASE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

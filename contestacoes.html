@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simplificação das Contestações Pendentes — Alanis Cruz</title>
+  <meta name="description" content="Case de Product Design: redesign da jornada de Contestações Pendentes em 3 dias na ConectCar." />
+  <link rel="icon" type="image/png" href="https://framerusercontent.com/images/gW1JgWqNj83YfCRKenhcsapZmk8.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Top Navigation (Figma: Header [465:72]) -->
+  <header class="site-header">
+    <nav class="header" aria-label="Navegação principal">
+      <a href="index.html" class="header-btn" aria-label="Voltar para a página inicial">AC</a>
+
+      <div class="header-body">
+        <a href="index.html#projects" class="header-link is-clicked" data-i18n="nav.projects">Projetos</a>
+        <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+        <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+        <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+      </div>
+
+      <div class="header-lang" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="header-link header-lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="header-link header-lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+
+      <button class="nav-mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-mobile-toggle>
+        <i data-feather="menu" aria-hidden="true"></i>
+      </button>
+
+      <a href="mailto:alanisqcruz@gmail.com" class="btn nav-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
+        <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
+        <span class="btn__label nav-mail-label" data-i18n="nav.copy">Copiar?</span>
+      </a>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="index.html#projects" class="header-link is-clicked" data-i18n="nav.projects">Projetos</a>
+    <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+    <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+    <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+  </div>
+
+  <main class="case-page--body20">
+    <!-- Case Hero (Figma: 516:7944) -->
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero-top case-hero-top--split">
+          <h1 class="case-title" data-i18n="contest.hero.title">Portal B2B</h1>
+          <p class="case-hero-subtitle" data-i18n="contest.hero.subtitle">Simplificação das Contestações Pendentes em Portal B2B</p>
+        </div>
+        <div class="case-cover case-cover--hero">
+          <img
+            src="https://framerusercontent.com/images/dri8Ei85HPkueCZfCJpx6L4h2yE.png?width=1280&height=480"
+            alt="Capa do case Simplificação das Contestações Pendentes"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Metadata + Contexto (Figma: 516:7971) -->
+    <section class="case-section case-section--context">
+      <div class="container">
+        <div class="case-context-grid">
+          <aside class="case-meta-stack case-meta-stack--lg">
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.role">Papel</h2>
+              <p class="case-meta-text">Product Designer</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.duration">Duração</h2>
+              <p class="case-meta-text" data-i18n="contest.meta.duration">3 dias</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.responsibilities">Responsabilidades</h2>
+              <ul class="case-meta-list">
+                <li data-i18n="contest.meta.r1">Reconstruir UX da jornada</li>
+                <li data-i18n="contest.meta.r2">Conduzir um time enxuto de Design e Produto para melhores evoluções</li>
+                <li data-i18n="contest.meta.r3">Identificar os gaps de usabilidade</li>
+                <li data-i18n="contest.meta.r4">Resolução de problemas em curto prazo</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="case-context-body">
+            <div class="case-section-divider">
+              <h2 class="section-title" data-i18n="case.context">Contexto</h2>
+              <div class="section-line" aria-hidden="true"></div>
+            </div>
+            <div class="case-body-lg">
+              <p data-i18n-html="contest.ctx.p1">
+                Contestações Pendentes é uma das jornadas mais acessadas de uma plataforma B2B em que estacionamentos conveniados, como shoppings e centros comerciais, gerenciam contestações de cobranças feitas via tag. Cada contestação fica aberta por <strong class="case-semibold">no máximo 10 dias</strong> antes de expirar.
+              </p>
+              <p data-i18n-html="contest.ctx.p2">
+                Quando a usabilidade trava o parceiro e a contestação expira sem resposta, o impacto é duplo para o negócio: <strong class="case-semibold">aumenta o número de chamados no suporte</strong> e o <strong class="case-semibold">valor permanece com o conveniado</strong>, deixando o cliente de fora.
+              </p>
+              <p data-i18n-html="contest.ctx.p3">
+                Diante de uma demanda crítica com prazo de <strong class="case-semibold">3 dias</strong>, assumi a condução de uma força-tarefa com mais <strong class="case-semibold">2 designers</strong> para destravar a jornada mais acessada do portal.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados (Figma: 516:7992) -->
+    <section class="case-section">
+      <div class="container">
+        <div class="case-results">
+          <div class="case-results-head">
+            <h2 class="case-results-title" data-i18n="case.results">Resultados</h2>
+          </div>
+
+          <p class="case-results-intro case-results-intro--lg" data-i18n="contest.res.intro">
+            Comparei no Clarity a versão anterior (11 dias em produção) com a nova (35 dias). Como os períodos foram diferentes, comparei as sessões pela média diária. Os números mostram que mais conveniados voltaram a usar a jornada e que concluem a ação principal com menos esforço.
+          </p>
+
+          <div class="case-stats-grid">
+            <div class="case-stat-card">
+              <p class="case-stat-num">14x</p>
+              <p class="case-stat-desc" data-i18n="contest.res.s1">mais sessões por dia</p>
+            </div>
+            <div class="case-stat-card">
+              <p class="case-stat-num">-43%</p>
+              <p class="case-stat-desc" data-i18n="contest.res.s2">no tempo médio</p>
+            </div>
+            <div class="case-stat-card">
+              <p class="case-stat-num">-40%</p>
+              <p class="case-stat-desc" data-i18n="contest.res.s3">de cliques mortos</p>
+            </div>
+            <div class="case-stat-card">
+              <p class="case-stat-num">-45%</p>
+              <p class="case-stat-desc" data-i18n="contest.res.s4">de retornos rápidos</p>
+            </div>
+          </div>
+
+          <div class="case-media">
+            <img
+              src="https://framerusercontent.com/images/6PGJHmTdPRlMkVSnSG2bdUDD4.jpg?width=1280&height=705"
+              alt="Comparativo de resultados no Clarity"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problema (Figma: 517:7506) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="case.problem">Problema</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="contest.prob.p1">
+                Sem tempo para entrevistas longas antes do redesenho, fui direto para os dados comportamentais no <strong class="case-semibold">Microsoft Clarity</strong> (analisando <strong class="case-semibold">11 dias de linha de base</strong> em gravações de sessão e mapas de calor).
+              </p>
+              <p data-i18n-html="contest.prob.p2">
+                O diagnóstico revelou <strong class="case-semibold">3 gargalos críticos</strong>:
+              </p>
+
+              <h3 data-i18n="contest.prob.h1">Scroll excessivo</h3>
+              <p data-i18n="contest.prob.b1">
+                Como a tabela apresentava muitas informações e a ação principal ficava no final dela, o usuário precisava rolar até o fim toda vez que fosse executar sua tarefa.
+              </p>
+              <div class="case-media">
+                <video autoplay loop muted playsinline>
+                  <source src="https://framerusercontent.com/assets/Sr2mnZR9a3rBiG5jSfySL2COuA.mp4" type="video/mp4" />
+                </video>
+              </div>
+
+              <h3 data-i18n="contest.prob.h2">Campos de ação em má localização</h3>
+              <p data-i18n-html="contest.prob.b2">
+                Os campos de ação em lote eram apertados e a tabela quebrava em dispositivos com pouca responsividade. Também, essa versão não tinha o fluxo de tratamento individual, modo que era usado por <strong class="case-semibold">90% dos parceiros</strong>.
+              </p>
+              <div class="case-media">
+                <video autoplay loop muted playsinline>
+                  <source src="assets/videos/contestacoes-campos-acao.mp4" type="video/mp4" />
+                </video>
+              </div>
+
+              <h3 data-i18n="contest.prob.h3">Confusão em entender como navegar</h3>
+              <p data-i18n="contest.prob.b3">
+                O usuário tinha dificuldade de entender como tratar as contestações pendentes, já que a ação principal ficava escondida até ele descobrir o scroll lateral. Isso muitas vezes resultava em frustração e abandono da jornada.
+              </p>
+              <div class="case-media">
+                <img
+                  src="assets/images/contestacoes-confusao-navegar.avif"
+                  alt="Análise de confusão na navegação das Contestações Pendentes"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Execução (Figma: 517:7522) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="case.execution">Execução</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="contest.exec.p1">
+                Com os problemas mapeados, montei um inventário de referências focado em ferramentas de gestão, que lidam com grande volume de informação em tabelas. Dois padrões guiaram a solução: <strong class="case-semibold">o drawer lateral</strong>, para aprofundar um item sem sair da lista, e a <strong class="case-semibold">expansão de tela</strong>, para ganhar espaço de leitura.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="https://framerusercontent.com/images/B3r7MZseKHYP2fWtH9iqDJ3GZa8.png?width=1111&height=746"
+              alt="Inventário de referências de tabelas e drawers"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h3 class="case-split-subtitle" data-i18n="contest.exec.sub1">Em lote</h3>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="contest.exec.p2">
+                O primeiro desafio foi o modo em lote, o mais complexo da jornada. Alguns conveniados ainda dependiam dele, e a tratativa precisava ficar na própria linha para permitir ações em série. Explorei dois caminhos: campos de ação direto na linha, ou linhas expansíveis. Segui com a expansão de linha porque ela dava espaço adequado para os campos de preenchimento, que era justamente um dos problemas da versão anterior.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="https://framerusercontent.com/images/XPVNLXtXuVJ4Iijzw0y9bISdHRg.png?width=1676&height=939"
+              alt="Exploração de soluções para o modo em lote"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h3 class="case-split-subtitle" data-i18n="contest.exec.sub2">Execução em time</h3>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="contest.exec.p3">
+                No segundo dia, organizei a força-tarefa e dividi as frentes por funcionalidade: uma designer refinou o modo em lote a partir das minhas explorações, eu fiquei com o modo individual e o drawer, e a outra designer ficou com a expansão de tela e a adição de colunas. No fim, consolidei e validei as soluções. Pelo prazo, tivemos <strong class="case-semibold">autonomia para propor a melhor solução dentro das regras de negócio já definidas</strong>, sem a rodada habitual de alinhamento com o front.
+              </p>
+              <p data-i18n="contest.exec.p4">
+                Também usei IA como apoio na ideação, mas as decisões de layout, hierarquia e funcionalidades foram minhas, e toda a construção foi feita no Figma com o uso do nosso Design System.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="https://framerusercontent.com/images/EI64ZGsgprwYYQmZIGHI723ks.png?width=1233&height=312"
+              alt="Organização das frentes da força-tarefa"
+              loading="lazy"
+            />
+          </div>
+          <div class="case-media case-media--full">
+            <img
+              src="https://framerusercontent.com/images/umitgf7Yxrg9uqnROL0NWwT23s.png?width=1282&height=666"
+              alt="Construção final no Figma com o Design System"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase da Solução (Framer alternating layout) -->
+    <section class="case-section case-showcase-section">
+      <div class="container">
+        <div class="case-showcase">
+          <div class="case-showcase-head">
+            <h2 class="case-showcase-title" data-i18n="contest.show.title">MAIS FOCO NA AÇÃO, MENOS TEMPO NA TABELA</h2>
+            <p class="case-showcase-subtitle" data-i18n="contest.show.subtitle">
+              Após todo esse processo, a proposta final foi apresentada e lançada no produto, sendo possível ser utilizada pelos usuários.
+            </p>
+          </div>
+
+          <div class="case-showcase-row">
+            <div class="case-showcase-text">
+              <h3 data-i18n="contest.show.r1.title">DIFERENTES MODOS DE TRABALHO</h3>
+              <p data-i18n="contest.show.r1.desc">
+                O modo individual voltou e vem pré-selecionado. O modo em lote continua disponível para quem trata várias contestações de uma vez.
+              </p>
+            </div>
+            <div class="case-showcase-media">
+              <video autoplay loop muted playsinline>
+                <source src="https://framerusercontent.com/assets/kVqXFEEqjbUIOwIYshO4PXQEQ.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+
+          <div class="case-showcase-row case-showcase-row--reverse">
+            <div class="case-showcase-text">
+              <h3 data-i18n="contest.show.r2.title">ADIÇÃO DE COLUNAS</h3>
+              <p data-i18n="contest.show.r2.desc">
+                O usuário tem liberdade para adicionar e remover as colunas que quiser, de acordo com a sua necessidade.
+              </p>
+            </div>
+            <div class="case-showcase-media">
+              <video autoplay loop muted playsinline>
+                <source src="https://framerusercontent.com/assets/MEXEnMnLSKsApGfaJx1x6IHVY.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+
+          <div class="case-showcase-row">
+            <div class="case-showcase-text">
+              <h3 data-i18n="contest.show.r3.title">EXPANSÃO DE TELA</h3>
+              <p data-i18n="contest.show.r3.desc">
+                Dá controle ao operador em telas menores ou menos responsivas, eliminando o excesso de rolagem.
+              </p>
+            </div>
+            <div class="case-showcase-media">
+              <video autoplay loop muted playsinline>
+                <source src="https://framerusercontent.com/assets/PRxtH9nLEbd6Yoh3TWm0XzYqY.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+
+          <div class="case-showcase-row case-showcase-row--reverse">
+            <div class="case-showcase-text">
+              <h3 data-i18n="contest.show.r4.title">TRATATIVA EM FOCO</h3>
+              <p data-i18n="contest.show.r4.desc">
+                Permite analisar detalhes da contestação sem sair da lista principal.
+              </p>
+            </div>
+            <div class="case-showcase-media">
+              <video autoplay loop muted playsinline>
+                <source src="https://framerusercontent.com/assets/yDeOqFzr5OS1ZM6gLpLBGHb1KU.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aprendizados (Figma: 518:7534) -->
+    <section class="case-section">
+      <div class="container">
+        <div class="case-learnings">
+          <div class="case-results-head">
+            <h2 class="case-results-title" data-i18n="case.learnings">Aprendizados</h2>
+          </div>
+
+          <p class="case-results-intro case-results-intro--lg" data-i18n="contest.learn.intro">
+            Esse projeto me ensinou a trabalhar com prazos curtos sem abrir mão da qualidade. Também foi um reforço da experiência conduzindo outros designers em um projeto, o que me ensinou a dividir melhor as tarefas para cada membro, acompanhar e entender seus raciocínios e juntar suas soluções em um resultado concreto para entrega.
+          </p>
+
+          <div class="case-learnings-list-wrap">
+            <h3 class="case-learnings-lead" data-i18n="contest.learn.lead">
+              Por ser uma demanda top-down com prazo de 3 dias, algumas etapas ficaram de fora. Com mais tempo, eu:
+            </h3>
+            <ul class="case-split-list case-body-lg">
+              <li data-i18n="contest.learn.b1">Conversaria diretamente com os conveniados ou com o time de atendimento para entender, na voz deles, as maiores dores da jornada e validação das novas funcionalidades propostas.</li>
+              <li data-i18n="contest.learn.b2">Mediria também com o Google Analytics a taxa de conclusão, os cenários de erro e quantas contestações expiram sem tratamento após os 10 dias.</li>
+              <li data-i18n="contest.learn.b3">Aprofundaria a análise de gravações e heatmaps para entender os 19,83% de cliques mortos que ainda existem.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer (Figma: Footer [479:121]) -->
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="footer-box reveal">
+        <div class="footer-content">
+          <p class="footer-subtitle" data-i18n="footer.subtitle">
+            Se sinta livre para mandar mensagem sobre design, tecnologia, negócios e projetos. 🤘
+          </p>
+          <a href="mailto:alanisqcruz@gmail.com" class="email-link" data-copy-email="alanisqcruz@gmail.com">
+            alanisqcruz@gmail.com
+          </a>
+          <div class="footer-cards">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Linkedin</p>
+                <p class="card-link__desc" data-i18n="footer.linkedinDesc">Vamos nos conectar!</p>
+              </div>
+            </a>
+            <a href="mailto:alanisqcruz@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20Curr%C3%ADculo" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/google-drive.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title" data-i18n="footer.resumeTitle">Currículo</p>
+                <p class="card-link__desc" data-i18n="footer.resumeDesc">Ver meu resumo</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <p class="footer-copyright">Copyright © Alanis Cruz 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

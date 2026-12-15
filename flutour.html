@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FluTour — Conexão entre turistas e o Norte Fluminense — Alanis Cruz</title>
+  <meta name="description" content="Case FluTour (2º lugar no HackAçu entre 124 soluções): aplicativo de ecoturismo conectando turistas ao Norte Fluminense." />
+  <link rel="icon" type="image/png" href="https://framerusercontent.com/images/gW1JgWqNj83YfCRKenhcsapZmk8.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="header" aria-label="Navegação principal">
+      <a href="index.html" class="header-btn" aria-label="Voltar para a página inicial">AC</a>
+      <div class="header-body">
+        <a href="index.html#projects" class="header-link is-clicked" data-i18n="nav.projects">Projetos</a>
+        <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+        <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+        <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+      </div>
+      <div class="header-lang" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="header-link header-lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="header-link header-lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+      <button class="nav-mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-mobile-toggle>
+        <i data-feather="menu" aria-hidden="true"></i>
+      </button>
+      <a href="mailto:alanisqcruz@gmail.com" class="btn nav-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
+        <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
+        <span class="btn__label nav-mail-label" data-i18n="nav.copy">Copiar?</span>
+      </a>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="index.html#projects" class="header-link is-clicked" data-i18n="nav.projects">Projetos</a>
+    <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+    <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+    <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+  </div>
+
+  <main class="case-page--body20">
+    <!-- Hero Section (FluTour) -->
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero-top case-hero-top--split">
+          <h1 class="case-title">FluTour</h1>
+          <p class="case-hero-subtitle" data-i18n="flutour.hero.subtitle">Conectando turistas e destinos do Norte Fluminense</p>
+        </div>
+        <div class="case-cover case-cover--hero">
+          <img
+            src="https://framerusercontent.com/images/M5Trxo7hNabB279fARMq70pTAAs.png?width=1280&height=480"
+            alt="Capa do aplicativo FluTour"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Metadata + Contexto (FluTour) -->
+    <section class="case-section case-section--context">
+      <div class="container">
+        <div class="case-context-grid">
+          <aside class="case-meta-stack case-meta-stack--lg">
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.event">Evento</h2>
+              <p class="case-meta-text">HackAçu</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.role">Papel</h2>
+              <p class="case-meta-text">UX/UI Designer</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.duration">Duração</h2>
+              <p class="case-meta-text" data-i18n="flutour.meta.duration">3 dias (2024)</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.responsibilities">Responsabilidades</h2>
+              <ul class="case-meta-list">
+                <li data-i18n="flutour.meta.r1">Discovery e pesquisa</li>
+                <li data-i18n="flutour.meta.r2">Alinhamento com produto</li>
+                <li data-i18n="flutour.meta.r3">Definição de MVP</li>
+                <li data-i18n="flutour.meta.r4">UX/UI Design</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="case-context-body">
+            <div class="case-section-divider">
+              <h2 class="section-title" data-i18n="case.context">Contexto</h2>
+              <div class="section-line" aria-hidden="true"></div>
+            </div>
+            <div class="case-body-lg">
+              <p data-i18n-html="flutour.ctx.p1">
+                O <strong class="case-semibold">HackAçu</strong> propôs desafios reais do Norte Fluminense, entre eles, a baixa visibilidade do ecoturismo e o pouco movimento nos comércios locais de cidades menores da região.
+              </p>
+              <p data-i18n-html="flutour.ctx.p2">
+                O desafio do nosso time multidisciplinar era estruturar, em <strong class="case-semibold">72 horas</strong>, uma solução digital viável que conectasse <strong class="case-semibold">dois lados do mercado</strong>:
+              </p>
+              <ul class="case-split-list">
+                <li data-i18n-html="flutour.ctx.b1"><strong>Turistas</strong>, que têm dificuldade para descobrir roteiros autênticos fora do eixo tradicional;</li>
+                <li data-i18n-html="flutour.ctx.b2"><strong>Comércios e guias locais</strong>, que perdem oportunidades de receita por falta de divulgação digital.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principal desafio -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="flutour.chal.title">Principal desafio</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="flutour.chal.p1">
+                Apesar de o Norte Fluminense ter destinos incríveis como São João da Barra, Macaé e Campos dos Goytacazes, o turismo local não é muito bem explorado, principalmente em cidades menores e fora do litoral. Além disso, há uma falta de divulgação e de dados sobre essa problemática, que recebe pouca atenção para uma solução. <strong class="case-semibold">A economia local é afetada, especialmente pequenos produtores e empreendedores no ramo do ecoturismo.</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Matriz CSD -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="flutour.csd.title">O que já sabemos?</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="flutour.csd.p1">
+                Para definir o rumo que irá seguir e o que já se sabe sobre o tema, foi realizada uma <strong class="case-semibold">Matriz CSD</strong>, que mapeia todas as Certezas, Suposições e Dúvidas. Com isso, todas as perguntas que precisavam ser respondidas ficaram claras, facilitando a etapa de pesquisa com o usuário.
+              </p>
+            </div>
+          </div>
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/flutour-matriz-csd.png"
+              alt="Matriz CSD do FluTour"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Entendendo o problema -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="flutour.prob.title">Entendendo o problema</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="flutour.prob.p1">
+                Com as perguntas mais claras e definidas, foi possível avançar para a etapa de pesquisa. Para isso, foi aplicado um questionário direcionado a dois perfis distintos: turistas e empreendedores.
+              </p>
+              <p data-i18n-html="flutour.prob.p2">
+                <strong class="case-semibold">O questionário obteve 30 respostas,</strong> nas quais foi identificado um denominador comum entre os usuários.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-learnings-list-wrap">
+            <h3 class="case-learnings-lead" data-i18n="flutour.prob.lead">Analisando as respostas pôde-se chegar em algumas conclusões:</h3>
+            <div class="case-stats-grid">
+              <div class="case-stat-card case-stat-card--left">
+                <p class="case-stat-num">100%</p>
+                <p class="case-stat-desc" data-i18n="flutour.prob.s1">dos donos de estabelecimentos acreditam que sua divulgação é ofuscada por outros destinos.</p>
+              </div>
+              <div class="case-stat-card case-stat-card--left">
+                <p class="case-stat-num">47%</p>
+                <p class="case-stat-desc" data-i18n="flutour.prob.s2">dos turistas encontram informações sobre seus destinos nas redes sociais.</p>
+              </div>
+              <div class="case-stat-card case-stat-card--left">
+                <p class="case-stat-num">50%</p>
+                <p class="case-stat-desc" data-i18n="flutour.prob.s3">acreditam que a dificuldade de divulgação e a infraestrutura básica são os maiores desafios enfrentados pelos empreendedores.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Negócio e Usuário -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="flutour.biz.title">Negócio e Usuário</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="flutour.biz.p1">
+                Para garantir que a ideia fosse sustentável além da interface, apoiei o time na construção do <strong class="case-semibold">Business Model Canvas</strong>, conectando proposta de valor, parceiros locais e modelo de incentivo.
+              </p>
+              <p data-i18n-html="flutour.biz.p2">
+                Com base nos dados da pesquisa e na restrição das 72h, definimos um <strong class="case-semibold">MVP (<em>Minimum Viable Product</em>)</strong> focado em 3 funcionalidades essenciais:
+              </p>
+              <ol class="case-split-list case-split-list--ordered">
+                <li data-i18n-html="flutour.biz.b1"><strong>Descoberta personalizada de destinos:</strong> navegação estilo <em>match</em> baseada nas preferências do turista para reduzir a sobrecarga de escolha.</li>
+                <li data-i18n-html="flutour.biz.b2"><strong>Cupons de comércios parceiros:</strong> incentivo direto para gerar fluxo e receita para negócios locais.</li>
+                <li data-i18n-html="flutour.biz.b3"><strong>Chat com guias locais:</strong> ponte rápida para tirar dúvidas, aumentar a segurança e personalizar o roteiro.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/flutour-canvas.png"
+              alt="Business Model Canvas do FluTour"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wireframe e Style Guide (Figma: 493:8290) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n-html="flutour.wf.title">Wireframe e<br />Style Guide</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="flutour.wf.p1">
+                Estruturei os fluxos principais em wireframes rápidos para validar a narrativa com o time de desenvolvimento e montei um <strong class="case-semibold">Style Guide</strong> enxuto para manter consistência visual na entrega do pitch.
+              </p>
+              <p data-i18n-html="flutour.wf.p2">
+                Após o evento, fiz uma <strong class="case-semibold">rodada de refinamento de UI</strong> focada em melhorar hierarquia visual, contraste e legibilidade das telas principais.
+              </p>
+              <div class="case-media case-media--full">
+                <img src="assets/images/flutour-wf-1.png" alt="Wireframes do FluTour — fluxo 1" loading="lazy" />
+              </div>
+              <div class="case-media case-media--full">
+                <img src="assets/images/flutour-wf-2.png" alt="Wireframes do FluTour — fluxo 2" loading="lazy" />
+              </div>
+              <div class="case-media case-media--full">
+                <img src="assets/images/flutour-wf-3.png" alt="Wireframes do FluTour — fluxo 3" loading="lazy" />
+              </div>
+              <div class="case-media case-media--full">
+                <img src="assets/images/flutour-wf-4.png" alt="Wireframes do FluTour — fluxo 4" loading="lazy" />
+              </div>
+              <div class="case-media case-media--full">
+                <img src="assets/images/flutour-wf-5.png" alt="Wireframes do FluTour — fluxo 5" loading="lazy" />
+              </div>
+              <div class="case-media case-media--full">
+                <img src="assets/images/flutour-wf-6.png" alt="Style Guide do FluTour" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apresentando a nossa proposta (Figma: 493:8304) -->
+    <section class="case-section case-showcase-section">
+      <div class="container">
+        <div class="case-showcase">
+          <div class="case-showcase-head">
+            <h2 class="case-showcase-title" data-i18n="flutour.show.title">APRESENTANDO A NOSSA PROPOSTA</h2>
+            <p class="case-showcase-subtitle" data-i18n="flutour.show.subtitle">
+              Após todo esse processo, a proposta final ficou dessa forma. Porém, após o Hackathon foi feito um redesign de todas as telas, mostrando como de fato seria o aplicativo do HackAçu.
+            </p>
+          </div>
+
+          <div class="case-showcase-row">
+            <div class="case-showcase-text">
+              <h3 data-i18n="flutour.show.r1.title">ENCONTRE SEU PRÓXIMO DESTINO</h3>
+              <p data-i18n-html="flutour.show.r1.desc">
+                Responda às perguntas com base no que você deseja para sua próxima viagem, <strong class="flutour-highlight">e o FluTour encontrará o destino ideal para você.</strong>
+              </p>
+            </div>
+            <div class="case-feature-media">
+              <div class="flutour-stage">
+                <img class="flutour-stage__bg" src="assets/images/flutour-backdrop-1.svg" alt="" aria-hidden="true" />
+                <div class="flutour-stage__canvas">
+                  <div class="flutour-chip flutour-chip--lg flutour-r1-chip1" data-i18n="flutour.show.r1.chip1">🗓️ Fim de semana</div>
+                  <div class="flutour-chip flutour-chip--sm flutour-r1-chip2" data-i18n="flutour.show.r1.chip2">💆‍♂️ Relaxamento</div>
+                  <div class="flutour-card flutour-r1-card">
+                    <div class="flutour-card__img">
+                      <img src="assets/images/flutour-sao-fidelis.png" alt="São Fidélis" loading="lazy" />
+                    </div>
+                    <p class="flutour-card__title" data-i18n="flutour.show.r1.cardTitle">O seu destino pode ser São Fidélis!</p>
+                    <p class="flutour-card__text" data-i18n="flutour.show.r1.cardText">
+                      São Fidélis, no estado do Rio de Janeiro, destaca-se por seu charme colonial, cortada pelo belo Rio Paraíba do Sul e cercada pela natureza do Parque Natural Municipal do Desengano, ideal para ecoturismo.
+                    </p>
+                  </div>
+                  <div class="flutour-phone flutour-phone--right">
+                    <video autoplay loop muted playsinline>
+                      <source src="https://framerusercontent.com/assets/zmEakaF7hFQCVMjdGB9BmIlwc.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-showcase-row case-showcase-row--reverse">
+            <div class="case-showcase-text">
+              <h3 data-i18n="flutour.show.r2.title">SAIBA QUAIS EVENTOS ESTÃO POR VIR</h3>
+              <p data-i18n-html="flutour.show.r2.desc">
+                Evita que alguma experiência excepcional na viagem seja perdida, trazendo possibilidade de <strong class="case-semibold">planejamento prévio e adesão de novas experiências.</strong>
+              </p>
+            </div>
+            <div class="case-feature-media">
+              <div class="flutour-stage flutour-stage--r2">
+                <img class="flutour-stage__bg flutour-stage__bg--flip" src="assets/images/flutour-backdrop-1.svg" alt="" aria-hidden="true" />
+                <div class="flutour-stage__canvas flutour-stage__canvas--r2">
+                  <div class="flutour-phone flutour-phone--r2">
+                    <video autoplay loop muted playsinline>
+                      <source src="https://framerusercontent.com/assets/EjN9Yqd7nz6wzwnqjDj4p4LpJM.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+
+                  <div class="flutour-location-pill">
+                    <span class="flutour-location-pill__city">
+                      <i data-feather="map-pin" aria-hidden="true"></i>
+                      São Fidélis
+                    </span>
+                    <span class="flutour-location-pill__action" data-i18n="flutour.show.r2.locAction">Trocar de local?</span>
+                  </div>
+
+                  <div class="flutour-event-card flutour-event-card--lg">
+                    <div class="flutour-event-card__img">
+                      <img src="assets/images/flutour-parquinho.png" alt="Parquinho Fest" loading="lazy" />
+                    </div>
+                    <p class="flutour-event-card__title">Parquinho Fest</p>
+                    <p class="flutour-event-card__desc" data-i18n="flutour.show.r2.ev1Desc">
+                      Descubra a alegria do Parquinho Fest, um evento que transforma São Fidélis em um mundo de diversão e aventura! Com brinquedos emocionantes para todas as idades, delícias gastronômicas irresistíveis e atrações culturais que capturam o espírito da cidade, o Parquinho Fest é a parada obrigatória para quem busca momentos inesquecíveis no coração do norte fluminense.
+                    </p>
+                    <p class="flutour-event-card__link" data-i18n="flutour.show.r2.more">Saiba mais</p>
+                  </div>
+
+                  <div class="flutour-event-card flutour-event-card--sm">
+                    <div class="flutour-event-card__img">
+                      <img src="assets/images/flutour-acampamento.png" alt="Acampamento Jovens Aventureiros" loading="lazy" />
+                    </div>
+                    <p class="flutour-event-card__title" data-i18n="flutour.show.r2.ev2Title">Acampamento Jovens Aventureiros</p>
+                    <p class="flutour-event-card__desc" data-i18n="flutour.show.r2.ev2Desc">
+                      Prepare-se para uma experiência única no Acampamento Jovens Aventureiros! Localizado em meio às paisagens naturais deslumbrantes do norte fluminense, este acampamento oferece atividades ao ar livre que vão desde trilhas desafiadoras até oficinas de sobrevivência na mata. É o destino perfeito para jovens que buscam adrenalina, novas amizades e momentos inesquecíveis de conexão com a natureza.
+                    </p>
+                    <p class="flutour-event-card__link" data-i18n="flutour.show.r2.more">Saiba mais</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-showcase-row">
+            <div class="case-showcase-text">
+              <h3 data-i18n="flutour.show.r3.title">EXPERIMENTE E ECONOMIZE</h3>
+              <p data-i18n-html="flutour.show.r3.desc">
+                O FluTour irá <strong class="case-semibold">recomendar estabelecimentos personalizados com base nos interesses de cada usuário.</strong> Para aumentar as chances de visita, o aplicativo também oferecerá descontos exclusivos, tornando a experiência ainda mais atrativa e acessível.
+              </p>
+            </div>
+            <div class="case-feature-media">
+              <div class="flutour-stage">
+                <img class="flutour-stage__bg" src="assets/images/flutour-backdrop-1.svg" alt="" aria-hidden="true" />
+                <div class="flutour-stage__canvas flutour-stage__canvas--r3">
+                  <div class="flutour-coupon-card">
+                    <div class="flutour-coupon-card__img">
+                      <img src="assets/images/flutour-la-gorda.png" alt="La gorda vegana" loading="lazy" />
+                    </div>
+                    <p class="flutour-coupon-card__title">La gorda vegana</p>
+                    <p class="flutour-coupon-card__desc" data-i18n="flutour.show.r3.cardDesc">
+                      La Gorda Vegana é o restaurante perfeito para quem busca uma experiência gastronômica vegana autêntica no norte fluminense...
+                    </p>
+                    <p class="flutour-coupon-card__promo" data-i18n="flutour.show.r3.promo">CUPOM 50% OFF NA SOBREMESA</p>
+                  </div>
+
+                  <div class="flutour-coupon-pill flutour-coupon-pill--1">
+                    <img class="flutour-coupon-pill__logo" src="assets/images/flutour-coupon-logo.png" alt="" loading="lazy" />
+                    <span data-i18n="flutour.show.r3.pill1">20% de desconto na refeição</span>
+                  </div>
+
+                  <div class="flutour-coupon-pill flutour-coupon-pill--2">
+                    <img class="flutour-coupon-pill__logo" src="assets/images/flutour-coupon-logo.png" alt="" loading="lazy" />
+                    <span data-i18n="flutour.show.r3.pill2">10% de desconto nas entradas</span>
+                  </div>
+
+                  <div class="flutour-phone flutour-phone--r3">
+                    <video autoplay loop muted playsinline>
+                      <source src="https://framerusercontent.com/assets/Hf0ZUQDkroYxYuRIlkLiJv7Ana0.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-showcase-row case-showcase-row--reverse">
+            <div class="case-showcase-text">
+              <h3 data-i18n="flutour.show.r4.title">TUDO NA PALMA DA SUA MÃO</h3>
+              <p data-i18n-html="flutour.show.r4.desc">
+                Desde a escolha do destino até a compra do roteiro de viagem, tudo acontece dentro do app, <strong class="case-semibold">evitando que as informações fiquem espalhadas e proporcionando um acesso mais fácil e organizado ao usuário.</strong>
+              </p>
+            </div>
+            <div class="case-feature-media">
+              <div class="flutour-stage">
+                <img class="flutour-stage__bg flutour-stage__bg--flip" src="assets/images/flutour-backdrop-1.svg" alt="" aria-hidden="true" />
+                <div class="flutour-stage__canvas flutour-stage__canvas--r4">
+                  <div class="flutour-phone flutour-phone--r4">
+                    <video autoplay loop muted playsinline>
+                      <source src="https://framerusercontent.com/assets/PEbxdjaliq6ay12oKnFAUMqfTt0.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+
+                  <div class="flutour-chat-bubble flutour-chat-bubble--user" data-i18n="flutour.show.r4.chat1">
+                    Oii Rogério! Eu gostaria de conhecer São Fidélis!
+                  </div>
+
+                  <div class="flutour-chat-bubble flutour-chat-bubble--guide" data-i18n="flutour.show.r4.chat2">
+                    Olá, Larissa! Que bom que você encontrou o seu destino, estou dando uma olhada no seu match e vi que você quer conhecer mais a natureza e cultura local. Está correto?
+                  </div>
+
+                  <div class="flutour-cta-card">
+                    <div>
+                      <p class="flutour-cta-card__title" data-i18n="flutour.show.r4.ctaTitle">Quer conhecer São Fidélis?</p>
+                      <p class="flutour-cta-card__sub" data-i18n="flutour.show.r4.ctaSub">Entre em contato com um dos nossos guias parceiros!</p>
+                    </div>
+                    <span class="flutour-cta-card__btn" data-i18n="flutour.show.r4.ctaBtn">Quero conhecer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="https://framerusercontent.com/images/03GDT4GSpAf0vyLcIvd8nXv0.png?width=4096&height=2896"
+              alt="Certificado de reconhecimento do HackAçu — FluTour"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aprendizado e próximos passos (Figma: 493:8383) -->
+    <section class="case-section">
+      <div class="container">
+        <div class="case-learnings">
+          <div class="case-results-head">
+            <h2 class="case-results-title" data-i18n="flutour.learn.title">Aprendizado e próximos passos</h2>
+          </div>
+
+          <div class="case-body-lg">
+            <p data-i18n="flutour.learn.p1">
+              Ficar em segundo lugar no meu primeiro Hackathon de fato foi uma experiência gratificante, senti que o esforço e carinho que eu e o meu grupo colocamos no FluTour foi bem visto e valorizado, realmente demonstrando que temos conhecimento para fazer algo de valor. Todo o perrengue e cansaço que passamos nesses três dias me mostraram que adaptabilidade, gestão de tempo e trabalho em equipe são cruciais para a dinâmica de trabalho, e que, graças a esses pontos, conseguimos fazer um produto que nos satisfez. Além de colocar à prova todo o meu conhecimento de pesquisa, inovação e prototipação.
+            </p>
+            <p data-i18n-html="flutour.learn.p2">
+              <strong class="case-semibold">O que eu faria para levar o projeto à produção:</strong> por ser um projeto de hackathon, o próximo passo seria conduzir testes de usabilidade moderados com turistas reais e validar a viabilidade operacional do lado B2B (como pequenos comerciantes e guias cadastrariam e manteriam cupons e disponibilidade atualizados sem atrito).
+            </p>
+            <p data-i18n="flutour.learn.p3">
+              Esse projeto foi um desafio que me trouxe evolução pessoal e profissional, e que particularmente eu tenho um carinho especial.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="footer-box reveal">
+        <div class="footer-content">
+          <p class="footer-subtitle" data-i18n="footer.subtitle">
+            Se sinta livre para mandar mensagem sobre design, tecnologia, negócios e projetos. 🤘
+          </p>
+          <a href="mailto:alanisqcruz@gmail.com" class="email-link" data-copy-email="alanisqcruz@gmail.com">
+            alanisqcruz@gmail.com
+          </a>
+          <div class="footer-cards">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Linkedin</p>
+                <p class="card-link__desc" data-i18n="footer.linkedinDesc">Vamos nos conectar!</p>
+              </div>
+            </a>
+            <a href="mailto:alanisqcruz@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20Curr%C3%ADculo" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/google-drive.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title" data-i18n="footer.resumeTitle">Currículo</p>
+                <p class="card-link__desc" data-i18n="footer.resumeDesc">Ver meu resumo</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <p class="footer-copyright">Copyright © Alanis Cruz 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

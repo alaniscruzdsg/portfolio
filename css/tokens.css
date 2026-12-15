@@ -1,0 +1,345 @@
+/* ==========================================================================
+   Alanis Cruz | Product Designer — Design System Tokens
+   Cores, Tipografia, Raios, Espaçamentos e Classes Utilitárias
+   ========================================================================== */
+
+:root {
+  /* ========================================================================
+     1. PRIMITIVES (Figma: Primitives.json — valores brutos)
+     ======================================================================== */
+  --feedback-blue: #28008D;
+  --feedback-yellow: #FFC21B;
+
+  --primary-100: #FF5E60;
+  --primary-200: #BB0606;
+  --primary-300: #700609;
+
+  --gray-100: #FFFFFF;
+  --gray-200: #FBFBFB;
+  --gray-300: #E6E6E6;
+  --gray-400: #343434;
+
+  /* ========================================================================
+     2. SEMANTICS (Figma: Semantics.json — aliases por papel de uso)
+     ======================================================================== */
+  --brand-dark: var(--primary-300);
+  --brand-main: var(--primary-200);
+  --brand-light: var(--primary-100);
+
+  --background-default: var(--gray-100);
+  --background-foreground: var(--gray-200);
+  --background-effect: var(--gray-300);
+
+  --typography-title: var(--gray-400);
+  --typography-text: var(--gray-400);
+  --typography-text-on-brand: var(--gray-100);
+
+  --feedback-proceed: var(--feedback-blue);
+  --feedback-alert: var(--feedback-yellow);
+
+  --border-default: var(--gray-300);
+
+  --icons-default: var(--gray-400);
+  --icons-on-brand: var(--gray-100);
+  --icons-on-feedback: var(--gray-100);
+
+  /* Layout Aliases (apontando para Semantics) */
+  --bg: var(--background-default);
+  --surface: var(--background-foreground);
+  --border: var(--border-default);
+  --text: var(--typography-text);
+  --brand: var(--brand-main);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1280px;
+  --gutter: clamp(20px, 5.5vw, 80px);
+
+  /* Font Family */
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Typography Tokens — Display */
+  --type-display-font: var(--font-sans);
+  --type-display-weight: 700;
+  --type-display-color: var(--typography-title);
+  --type-display-size: 64px;
+  --type-display-tracking: -0.03px;
+  --type-display-leading: 120%;
+
+  /* Typography Tokens — H1 */
+  --type-h1-font: var(--font-sans);
+  --type-h1-weight: 700;
+  --type-h1-color: var(--typography-title);
+  --type-h1-size: 40px;
+  --type-h1-tracking: -0.03px;
+  --type-h1-leading: 120%;
+
+  /* Typography Tokens — H2 */
+  --type-h2-font: var(--font-sans);
+  --type-h2-weight: 700;
+  --type-h2-color: var(--typography-title);
+  --type-h2-size: 32px;
+  --type-h2-tracking: -0.03px;
+  --type-h2-leading: 120%;
+
+  /* Typography Tokens — H2 Alt */
+  --type-h2-alt-font: var(--font-sans);
+  --type-h2-alt-weight: 400;
+  --type-h2-alt-color: var(--typography-title);
+  --type-h2-alt-size: 32px;
+  --type-h2-alt-tracking: -0.03px;
+  --type-h2-alt-leading: 120%;
+
+  /* Typography Tokens — H3 */
+  --type-h3-font: var(--font-sans);
+  --type-h3-weight: 700;
+  --type-h3-color: var(--typography-title);
+  --type-h3-size: 24px;
+  --type-h3-tracking: -0.03px;
+  --type-h3-leading: 120%;
+
+  /* Typography Tokens — H3 Alt */
+  --type-h3-alt-font: var(--font-sans);
+  --type-h3-alt-weight: 400;
+  --type-h3-alt-color: var(--typography-title);
+  --type-h3-alt-size: 24px;
+  --type-h3-alt-tracking: -0.03px;
+  --type-h3-alt-leading: 120%;
+
+  /* Typography Tokens — H4 */
+  --type-h4-font: var(--font-sans);
+  --type-h4-weight: 700;
+  --type-h4-color: var(--typography-title);
+  --type-h4-size: 20px;
+  --type-h4-tracking: -0.03px;
+  --type-h4-leading: 150%;
+
+  /* Typography Tokens — Body 24 */
+  --type-body-24-regular-font: var(--font-sans);
+  --type-body-24-regular-weight: 400;
+  --type-body-24-regular-color: var(--typography-text);
+  --type-body-24-regular-size: 24px;
+  --type-body-24-regular-tracking: 0px;
+  --type-body-24-regular-leading: 150%;
+
+  --type-body-24-semibold-font: var(--font-sans);
+  --type-body-24-semibold-weight: 600;
+  --type-body-24-semibold-color: var(--typography-text);
+  --type-body-24-semibold-size: 24px;
+  --type-body-24-semibold-tracking: 0px;
+  --type-body-24-semibold-leading: 150%;
+
+  /* Typography Tokens — Body 20 */
+  --type-body-20-regular-font: var(--font-sans);
+  --type-body-20-regular-weight: 400;
+  --type-body-20-regular-color: var(--typography-text);
+  --type-body-20-regular-size: 20px;
+  --type-body-20-regular-tracking: -0.03px;
+  --type-body-20-regular-leading: 150%;
+
+  --type-body-20-semibold-font: var(--font-sans);
+  --type-body-20-semibold-weight: 600;
+  --type-body-20-semibold-color: var(--typography-text);
+  --type-body-20-semibold-size: 20px;
+  --type-body-20-semibold-tracking: -0.03px;
+  --type-body-20-semibold-leading: 150%;
+
+  /* Typography Tokens — Body 18 */
+  --type-body-18-regular-font: var(--font-sans);
+  --type-body-18-regular-weight: 400;
+  --type-body-18-regular-color: var(--typography-text);
+  --type-body-18-regular-size: 18px;
+  --type-body-18-regular-tracking: -0.03px;
+  --type-body-18-regular-leading: 150%;
+
+  --type-body-18-semibold-font: var(--font-sans);
+  --type-body-18-semibold-weight: 600;
+  --type-body-18-semibold-color: var(--typography-text);
+  --type-body-18-semibold-size: 18px;
+  --type-body-18-semibold-tracking: -0.03px;
+  --type-body-18-semibold-leading: 150%;
+
+  --type-body-18-bold-font: var(--font-sans);
+  --type-body-18-bold-weight: 700;
+  --type-body-18-bold-color: var(--typography-text);
+  --type-body-18-bold-size: 18px;
+  --type-body-18-bold-tracking: 0px;
+  --type-body-18-bold-leading: 150%;
+
+  /* Typography Tokens — Body 16 */
+  --type-body-16-regular-font: var(--font-sans);
+  --type-body-16-regular-weight: 400;
+  --type-body-16-regular-color: var(--typography-text);
+  --type-body-16-regular-size: 16px;
+  --type-body-16-regular-tracking: -0.03px;
+  --type-body-16-regular-leading: 150%;
+
+  --type-body-16-semibold-font: var(--font-sans);
+  --type-body-16-semibold-weight: 600;
+  --type-body-16-semibold-color: var(--typography-text);
+  --type-body-16-semibold-size: 16px;
+  --type-body-16-semibold-tracking: -0.03px;
+  --type-body-16-semibold-leading: 150%;
+
+  /* Typography Tokens — Details 12 */
+  --type-details-12-regular-font: var(--font-sans);
+  --type-details-12-regular-weight: 400;
+  --type-details-12-regular-color: var(--typography-text);
+  --type-details-12-regular-size: 12px;
+  --type-details-12-regular-tracking: -0.03px;
+  --type-details-12-regular-leading: 100%;
+
+  --type-details-12-semibold-font: var(--font-sans);
+  --type-details-12-semibold-weight: 600;
+  --type-details-12-semibold-color: var(--typography-text);
+  --type-details-12-semibold-size: 12px;
+  --type-details-12-semibold-tracking: -0.03px;
+  --type-details-12-semibold-leading: 100%;
+
+  /* Motion */
+  --transition: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Color & Typography Utility Classes */
+.text-brand {
+  color: var(--brand);
+}
+
+.text-display {
+  font-family: var(--type-display-font);
+  font-weight: var(--type-display-weight);
+  color: var(--type-display-color);
+  font-size: var(--type-display-size);
+  letter-spacing: var(--type-display-tracking);
+  line-height: var(--type-display-leading);
+}
+
+.text-h1 {
+  font-family: var(--type-h1-font);
+  font-weight: var(--type-h1-weight);
+  color: var(--type-h1-color);
+  font-size: var(--type-h1-size);
+  letter-spacing: var(--type-h1-tracking);
+  line-height: var(--type-h1-leading);
+}
+
+.text-h2 {
+  font-family: var(--type-h2-font);
+  font-weight: var(--type-h2-weight);
+  color: var(--type-h2-color);
+  font-size: var(--type-h2-size);
+  letter-spacing: var(--type-h2-tracking);
+  line-height: var(--type-h2-leading);
+}
+
+.text-h2-alt {
+  font-family: var(--type-h2-alt-font);
+  font-weight: var(--type-h2-alt-weight);
+  color: var(--type-h2-alt-color);
+  font-size: var(--type-h2-alt-size);
+  letter-spacing: var(--type-h2-alt-tracking);
+  line-height: var(--type-h2-alt-leading);
+}
+
+.text-h3 {
+  font-family: var(--type-h3-font);
+  font-weight: var(--type-h3-weight);
+  color: var(--type-h3-color);
+  font-size: var(--type-h3-size);
+  letter-spacing: var(--type-h3-tracking);
+  line-height: var(--type-h3-leading);
+}
+
+.text-h3-alt {
+  font-family: var(--type-h3-alt-font);
+  font-weight: var(--type-h3-alt-weight);
+  color: var(--type-h3-alt-color);
+  font-size: var(--type-h3-alt-size);
+  letter-spacing: var(--type-h3-alt-tracking);
+  line-height: var(--type-h3-alt-leading);
+}
+
+.text-h4 {
+  font-family: var(--type-h4-font);
+  font-weight: var(--type-h4-weight);
+  color: var(--type-h4-color);
+  font-size: var(--type-h4-size);
+  letter-spacing: var(--type-h4-tracking);
+  line-height: var(--type-h4-leading);
+}
+
+.text-body-20-regular {
+  font-family: var(--type-body-20-regular-font);
+  font-weight: var(--type-body-20-regular-weight);
+  color: var(--type-body-20-regular-color);
+  font-size: var(--type-body-20-regular-size);
+  letter-spacing: var(--type-body-20-regular-tracking);
+  line-height: var(--type-body-20-regular-leading);
+}
+
+.text-body-20-semibold {
+  font-family: var(--type-body-20-semibold-font);
+  font-weight: var(--type-body-20-semibold-weight);
+  color: var(--type-body-20-semibold-color);
+  font-size: var(--type-body-20-semibold-size);
+  letter-spacing: var(--type-body-20-semibold-tracking);
+  line-height: var(--type-body-20-semibold-leading);
+}
+
+.text-body-18-regular {
+  font-family: var(--type-body-18-regular-font);
+  font-weight: var(--type-body-18-regular-weight);
+  color: var(--type-body-18-regular-color);
+  font-size: var(--type-body-18-regular-size);
+  letter-spacing: var(--type-body-18-regular-tracking);
+  line-height: var(--type-body-18-regular-leading);
+}
+
+.text-body-18-semibold {
+  font-family: var(--type-body-18-semibold-font);
+  font-weight: var(--type-body-18-semibold-weight);
+  color: var(--type-body-18-semibold-color);
+  font-size: var(--type-body-18-semibold-size);
+  letter-spacing: var(--type-body-18-semibold-tracking);
+  line-height: var(--type-body-18-semibold-leading);
+}
+
+.text-body-16-regular {
+  font-family: var(--type-body-16-regular-font);
+  font-weight: var(--type-body-16-regular-weight);
+  color: var(--type-body-16-regular-color);
+  font-size: var(--type-body-16-regular-size);
+  letter-spacing: var(--type-body-16-regular-tracking);
+  line-height: var(--type-body-16-regular-leading);
+}
+
+.text-body-16-semibold {
+  font-family: var(--type-body-16-semibold-font);
+  font-weight: var(--type-body-16-semibold-weight);
+  color: var(--type-body-16-semibold-color);
+  font-size: var(--type-body-16-semibold-size);
+  letter-spacing: var(--type-body-16-semibold-tracking);
+  line-height: var(--type-body-16-semibold-leading);
+}
+
+.text-details-12-regular {
+  font-family: var(--type-details-12-regular-font);
+  font-weight: var(--type-details-12-regular-weight);
+  color: var(--type-details-12-regular-color);
+  font-size: var(--type-details-12-regular-size);
+  letter-spacing: var(--type-details-12-regular-tracking);
+  line-height: var(--type-details-12-regular-leading);
+}
+
+.text-details-12-semibold {
+  font-family: var(--type-details-12-semibold-font);
+  font-weight: var(--type-details-12-semibold-weight);
+  color: var(--type-details-12-semibold-color);
+  font-size: var(--type-details-12-semibold-size);
+  letter-spacing: var(--type-details-12-semibold-tracking);
+  line-height: var(--type-details-12-semibold-leading);
+}

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criação da v.2 de um Design System escalável — Alanis Cruz</title>
+  <meta name="description" content="Case de Design System e Design Ops: criação da v.2 do DotDS com tokens semânticos, Atomic Design e governança." />
+  <link rel="icon" type="image/png" href="https://framerusercontent.com/images/gW1JgWqNj83YfCRKenhcsapZmk8.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="header" aria-label="Navegação principal">
+      <a href="index.html" class="header-btn" aria-label="Voltar para a página inicial">AC</a>
+      <div class="header-body">
+        <a href="index.html#projects" class="header-link is-clicked" data-i18n="nav.projects">Projetos</a>
+        <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+        <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+        <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+      </div>
+      <div class="header-lang" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="header-link header-lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="header-link header-lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+      <button class="nav-mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-mobile-toggle>
+        <i data-feather="menu" aria-hidden="true"></i>
+      </button>
+      <a href="mailto:alanisqcruz@gmail.com" class="btn nav-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
+        <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
+        <span class="btn__label nav-mail-label" data-i18n="nav.copy">Copiar?</span>
+      </a>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="index.html#projects" class="header-link is-clicked" data-i18n="nav.projects">Projetos</a>
+    <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
+    <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
+    <a href="#contato" class="header-link" data-i18n="nav.resume">Currículo</a>
+  </div>
+
+  <main class="case-page--body20">
+    <!-- Hero Section (DotDS) -->
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero-top case-hero-top--split">
+          <h1 class="case-title">DotDS</h1>
+          <p class="case-hero-subtitle" data-i18n="dotds.hero.subtitle">Criação da v.2 de um Design System escalável multi-produto</p>
+        </div>
+        <div class="case-cover case-cover--hero">
+          <img
+            src="assets/images/dotds-hero.png"
+            alt="Capa do case DotDS v.2"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Metadata + Contexto (Figma: 493:7995) -->
+    <section class="case-section case-section--context">
+      <div class="container">
+        <div class="case-context-grid">
+          <aside class="case-meta-stack case-meta-stack--lg">
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.company">Empresa</h2>
+              <p class="case-meta-text">ConectCar</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.role">Papel</h2>
+              <p class="case-meta-text">UX/UI Designer</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.duration">Duração</h2>
+              <p class="case-meta-text" data-i18n="dotds.meta.duration">Jan 2025 - Dez 2025</p>
+            </div>
+            <div class="case-meta-group">
+              <h2 class="case-meta-label" data-i18n="case.responsibilities">Responsabilidades</h2>
+              <ul class="case-meta-list">
+                <li data-i18n="dotds.meta.r1">Evoluir o Design System</li>
+                <li data-i18n="dotds.meta.r2">Atualizar e modernizar tokens</li>
+                <li data-i18n="dotds.meta.r3">Reduzir redundâncias</li>
+                <li data-i18n="dotds.meta.r4">Documentar e acompanhar evoluções e uso pelo time</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="case-context-body">
+            <div class="case-section-divider">
+              <h2 class="section-title" data-i18n="case.context">Contexto</h2>
+              <div class="section-line" aria-hidden="true"></div>
+            </div>
+            <div class="case-body-lg">
+              <p data-i18n-html="dotds.ctx.p1">
+                O DotDS, Design System da ConectCar, carregava um problema crônico: <strong class="case-semibold">o Design System nunca supria todas as necessidades do time de design.</strong> Ao longo do tempo se teve muitas criações redundantes ausente do melhor uso das ferramentas e tempo hábil de trabalho, resultando em um arquivo inflado com 1.099 componentes, sem padronização e nem governança.
+              </p>
+              <p data-i18n-html="dotds.ctx.p2">
+                Com isso, o meu principal desafio era <strong class="case-semibold">reduzir esse arquivo e trazer maior padronização e maleabilidade para o time de design.</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados (Figma: Section Results [493:8016]) -->
+    <section class="case-section">
+      <div class="container">
+        <div class="case-results">
+          <div class="case-results-head">
+            <h2 class="case-results-title" data-i18n="case.results">Resultados</h2>
+          </div>
+
+          <p class="case-results-intro case-results-intro--lg" data-i18n="dotds.res.intro">
+            Todo o Design System foi refatorado, indo de 1.099 para 324 componentes, novos tokens e maior aplicação das normas WCAG. Ocasionando em redução de 40% do tempo de entrega por feature e 87% de adoção em todos os produtos da empresa.
+          </p>
+
+          <div class="case-stats-grid">
+            <div class="case-stat-card">
+              <p class="case-stat-num">-40%</p>
+              <p class="case-stat-desc" data-i18n="dotds.res.s1">no tempo de entrega pelo time</p>
+            </div>
+            <div class="case-stat-card">
+              <p class="case-stat-num">87%</p>
+              <p class="case-stat-desc" data-i18n="dotds.res.s2">na taxa de adoção de todos os produtos da empresa</p>
+            </div>
+            <div class="case-stat-card">
+              <p class="case-stat-num">-70%</p>
+              <p class="case-stat-desc" data-i18n="dotds.res.s3">de componentes do DS, excluindo redundante</p>
+            </div>
+          </div>
+
+          <div class="case-media">
+            <img
+              src="https://framerusercontent.com/images/SbGaYCsRtcFUjsEXr5imXq1o.jpg?width=1280&height=705"
+              alt="Resumo visual dos resultados do DotDS v.2"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problema (DotDS) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="case.problem">Problema</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="dotds.prob.p1">
+                Para entender onde trabalhar primeiro, precisamos entender todas as necessidades que o time precisava no momento. Então, para isso, questionei:
+              </p>
+              <h3 data-i18n="dotds.prob.h1">O que realmente é uma necessidade real?</h3>
+              <p data-i18n="dotds.prob.p2">
+                A resposta ficou clara quando foi analisado como o time usava o Design System naquele momento, deixando claro 3 pontos:
+              </p>
+              <ul class="case-split-list">
+                <li data-i18n-html="dotds.prob.b1"><strong>Retrabalho constante:</strong> o time de 5 designers perdia horas recriando e ajustando componentes básicos em vez de focar em discovery e usabilidade.</li>
+                <li data-i18n-html="dotds.prob.b2"><strong>Inconsistência entre produtos:</strong> fluxos B2B e B2C divergiam visualmente e funcionalmente, dificultando a manutenção.</li>
+                <li data-i18n-html="dotds.prob.b3"><strong>Baixa confiança na biblioteca:</strong> mesmo inflado, o Design System não atendia às necessidades reais do dia a dia dos squads.</li>
+              </ul>
+              <div class="case-split-list-group">
+                <p data-i18n="dotds.prob.chalLead">O meu desafio era...</p>
+                <p class="case-challenge-statement" data-i18n="dotds.prob.chalStmt">
+                  Reestruturar o Design System para suportar múltiplos produtos com consistência e escala, sem paralisar o roadmap das entregas em andamento.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/dotds-problema.png"
+              alt="Mapeamento do estado anterior do Design System"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abordagem, Tokens & Componentes (Figma: Section Approach [493:8041]) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="dotds.app.title">Abordagem</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="dotds.app.p1">
+                Em vez de fazer uma troca abrupta (<em>big bang</em>) que travaria o time, estruturei uma <strong class="case-semibold">migração gradual orientada por uso real:</strong>
+              </p>
+              <ul class="case-split-list">
+                <li data-i18n-html="dotds.app.b1"><strong>Priorização pelos tokens e componentes Core:</strong> comecei pela base e pelos componentes que apareciam na maioria das jornadas críticas para gerar ganho rápido de produtividade.</li>
+                <li data-i18n-html="dotds.app.b2"><strong>v.1 e v.2 rodando em paralelo:</strong> mantive a biblioteca legada ativa para manutenções pontuais, enquanto todas as jornadas novas já nasciam com os componentes da v.2. Isso garantiu adoção orgânica sem bloqueios de entrega.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h3 class="case-split-subtitle" data-i18n="dotds.tok.title">Execução dos Tokens</h3>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n-html="dotds.tok.p1">
+                Estruturei <strong class="case-semibold">138 tokens</strong> usando Figma Variables em uma arquitetura de <strong class="case-semibold">primitives e semantics</strong>, separando valores brutos de intenção de uso (status, ações e suporte a whitelabel). Todas as combinações foram revisadas com base nas diretrizes de contraste <strong class="case-semibold">WCAG</strong>, garantindo acessibilidade desde a fundação.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/dotds-tokens.png"
+              alt="Estrutura de tokens primitivos e semânticos no DotDS"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h3 class="case-split-subtitle" data-i18n="dotds.comp.title">Execução dos componentes</h3>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="dotds.comp.p1">
+                Com todos os tokens definidos, foi refatorado todos os componentes Core, juntando todas as variações redundantes em apenas um componente com o uso das propriedades, aplicação do conceito de Atomic Design, construção das variações de aplicações Desktop e Mobile e os estados com o uso dos tokens.
+              </p>
+              <p data-i18n="dotds.comp.p2">
+                Toda essa construção trouxe possibilidade de trabalhar em componentes mais complexos, com uma base mais sólida e melhor aplicabilidade da padronagem.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/dotds-componentes.png"
+              alt="Componentes Core refatorados com Atomic Design"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Templates (Figma: Section Templates [493:8061]) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="dotds.tpl.title">Templates</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="dotds.tpl.p1">
+                Porém, mesmo com os novos componentes e maior maleabilidade, o time de Design ainda sofria de um problema:
+              </p>
+              <h3 data-i18n="dotds.tpl.h1">Se tinha pouco tempo para a construção das telas, não sobrando tempo para melhor análise de pesquisa e usabilidade</h3>
+              <p data-i18n="dotds.tpl.p2">
+                Como solução foi construído os Templates de páginas e os Slots, onde toda a estrutura base constituída de padrões e uso dos componentes e tokens já estavam prontas, sendo necessário apenas alimentar o conteúdo, no qual também poderia se utilizar dos diversos componentes do Design System.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/dotds-templates.png"
+              alt="Page Templates e Slots no DotDS"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nova Estrutura (Figma: Section New Structure [493:8069]) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="dotds.str.title">Nova estrutura</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="dotds.str.p1">
+                Com o início do uso dos componentes foi percebido que cada produto tinha necessidades específicas, onde algumas vezes não se aplicava a nenhum outro produto. Por isso, foi introduzido a nova estrutura de hierarquia das bibliotecas:
+              </p>
+              <ul class="case-split-list">
+                <li data-i18n-html="dotds.str.b1"><strong>Local Components:</strong> Componentes criados e utilizados apenas em uma jornada.</li>
+                <li data-i18n-html="dotds.str.b2"><strong>UILib:</strong> Componentes utilizados apenas naquele produto</li>
+                <li data-i18n-html="dotds.str.b3"><strong>DotDS:</strong> Design System multiproduto da empresa.</li>
+              </ul>
+              <p data-i18n="dotds.str.p2">
+                Era possível promover esses componentes, onde um Local Componentes poderia virar um UILib, e um UILib virar DotDS.
+              </p>
+              <div class="case-callout" data-i18n="dotds.str.callout">
+                A imagem abaixo é apenas uma exemplificação da nova estrutura, sem revelar as bibliotecas e nem produtos oficiais da empresa.
+              </div>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/dotds-estrutura.png"
+              alt="Hierarquia de 3 camadas: Local Components, UILib e DotDS"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governança (Figma: Section Governance [493:8081]) -->
+    <section class="case-section case-section--split">
+      <div class="container">
+        <div class="case-split-wrap">
+          <div class="case-split-row">
+            <div class="case-split-head">
+              <h2 class="case-split-title" data-i18n="dotds.gov.title">Governança</h2>
+            </div>
+            <div class="case-split-body">
+              <p data-i18n="dotds.gov.p1">
+                Para manter a Governança do Design System e o fluxo de melhoria, foi criado a DSync, um ritual mensal que gera um relatório em base da adoção do time de Design ao Design System, medindo a qualidade do uso, se há débitos técnicos e possíveis melhorias para os tokens e componentes.
+              </p>
+              <div class="case-split-list-group">
+                <p class="case-split-lead" data-i18n="dotds.gov.lead">Como funciona o fluxo de governança:</p>
+                <ul class="case-split-list">
+                  <li data-i18n="dotds.gov.b1">Auditamos as jornadas concluídas e em QA para acompanhar a taxa real de adoção do DS;</li>
+                  <li data-i18n="dotds.gov.b2">Mapeamos débitos visuais/técnicos e componentes candidatos à promoção para o Core;</li>
+                  <li data-i18n="dotds.gov.b3">Priorizamos evoluções do DS com uma matriz de decisão baseada em impacto e recorrência entre produtos.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-media case-media--full">
+            <img
+              src="assets/images/dotds-governanca.png"
+              alt="Fluxo de governança DSync"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aprendizados (DotDS) -->
+    <section class="case-section">
+      <div class="container">
+        <div class="case-learnings">
+          <div class="case-results-head">
+            <h2 class="case-results-title" data-i18n="case.learnings">Aprendizados</h2>
+          </div>
+
+          <p class="case-results-intro case-results-intro--lg" data-i18n="dotds.learn.intro">
+            Todo esse projeto me deu a oportunidade de trabalhar para um usuário diferente: o designer do meu time. Com isso, me trouxe maior perspectiva das problemáticas que surgem em um workflow real de trabalho e como eu poderia equilibrar as necessidades de negócio e usuário para trazer o melhor resultado a diversos produtos da empresa, sendo visíveis nas métricas.
+          </p>
+
+          <div class="case-learnings-list-wrap">
+            <h3 class="case-learnings-lead" data-i18n="dotds.learn.lead">
+              Porém, se eu tivesse a oportunidade, eu faria duas coisas diferentes:
+            </h3>
+            <ul class="case-split-list case-body-lg">
+              <li data-i18n="dotds.learn.b1">Envolveria mais o time de desenvolvimento, para trazer melhor versionamento entre os dois times, agilizando mais ainda o processo de handoff e aplicabilidade em código.</li>
+              <li data-i18n="dotds.learn.b2">Introduziria o uso de Inteligência Artificial para melhor orquestração, agilidade em documentação e alimentação base para o uso de outros agentes e skills, agilizando mais ainda o workflow do time de design e desenvolvimento.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="footer-box reveal">
+        <div class="footer-content">
+          <p class="footer-subtitle" data-i18n="footer.subtitle">
+            Se sinta livre para mandar mensagem sobre design, tecnologia, negócios e projetos. 🤘
+          </p>
+          <a href="mailto:alanisqcruz@gmail.com" class="email-link" data-copy-email="alanisqcruz@gmail.com">
+            alanisqcruz@gmail.com
+          </a>
+          <div class="footer-cards">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/linkedin.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title">Linkedin</p>
+                <p class="card-link__desc" data-i18n="footer.linkedinDesc">Vamos nos conectar!</p>
+              </div>
+            </a>
+            <a href="mailto:alanisqcruz@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20Curr%C3%ADculo" class="card-link">
+              <div class="card-link__icons">
+                <img class="card-link__app-icon" src="assets/icons/google-drive.svg" alt="" />
+                <i data-feather="arrow-right" class="card-link__arrow" aria-hidden="true"></i>
+              </div>
+              <div class="card-link__content">
+                <p class="card-link__title" data-i18n="footer.resumeTitle">Currículo</p>
+                <p class="card-link__desc" data-i18n="footer.resumeDesc">Ver meu resumo</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <p class="footer-copyright">Copyright © Alanis Cruz 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
