@@ -137,7 +137,7 @@ function initCaseCursor() {
   cursor.setAttribute("aria-hidden", "true");
   cursor.innerHTML = `
     <i data-feather="star" aria-hidden="true"></i>
-    <span>VER CASE</span>
+    <span class="case-cursor__label" data-i18n="cursor.viewCase">VER CASE</span>
   `;
   document.body.appendChild(cursor);
 

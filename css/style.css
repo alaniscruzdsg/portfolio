@@ -1486,9 +1486,138 @@ button {
     display: none;
   }
 
+  .case-hero {
+    padding-top: 98px;
+    padding-bottom: 24px;
+  }
+
   .case-hero-top {
     flex-direction: column;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .case-title {
+    font-size: var(--type-display-size);
+    line-height: 48px;
+  }
+
+  .case-hero-subtitle {
+    font-size: var(--type-h2-alt-size);
+    line-height: 36px;
+  }
+
+  .case-section {
+    padding-block: 40px;
+  }
+
+  .case-context-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .case-meta-stack--lg {
+    gap: 24px;
+  }
+
+  .case-meta-stack--lg .case-meta-label {
+    font-size: var(--type-h3-size);
+    line-height: 32px;
+    margin-bottom: 8px;
+  }
+
+  .case-meta-stack--lg .case-meta-text,
+  .case-meta-stack--lg .case-meta-list {
+    font-size: var(--type-body-18-regular-size);
+    line-height: 150%;
+  }
+
+  .case-context-body {
+    gap: 8px;
+  }
+
+  .case-section-divider {
     gap: 12px;
+  }
+
+  .case-section-divider .section-title {
+    font-size: var(--type-h1-size);
+    line-height: 40px;
+  }
+
+  .case-section-divider .section-line {
+    display: block;
+  }
+
+  .case-page--body20 .case-body-lg,
+  .case-page--body20 .case-split-body,
+  .case-page--body20 .case-results-intro--lg {
+    font-size: var(--type-body-18-regular-size);
+    line-height: 150%;
+  }
+
+  .case-split-wrap,
+  .case-split-row,
+  .case-results,
+  .case-learnings {
+    gap: 24px;
+  }
+
+  .case-split-title,
+  .case-results-title {
+    font-size: var(--type-h1-size);
+    line-height: 40px;
+  }
+
+  .case-split-subtitle {
+    font-size: var(--type-h2-size);
+    line-height: 36px;
+  }
+
+  .case-page--body20 .case-split-body h3,
+  .case-learnings-lead {
+    font-size: var(--type-h4-size);
+    line-height: 28px;
+  }
+
+  .case-page--body20 .case-split-body h3.case-heading-h3,
+  .case-challenge-statement {
+    font-size: var(--type-h3-size);
+    line-height: 32px;
+  }
+
+  .case-split-lead {
+    font-size: var(--type-h4-size);
+    font-weight: 700;
+    line-height: 28px;
+  }
+
+  .case-split-list {
+    padding-left: 27px;
+  }
+
+  .case-results-head {
+    gap: 12px;
+  }
+
+  .case-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .case-stat-card {
+    padding: 24px;
+    gap: 16px;
+  }
+
+  .case-stat-num {
+    font-size: var(--type-display-size);
+    line-height: 48px;
+  }
+
+  .case-stat-desc {
+    font-size: var(--type-body-18-regular-size);
+    line-height: 150%;
   }
 
   .case-event-badge {
