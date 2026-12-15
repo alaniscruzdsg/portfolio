@@ -37,7 +37,8 @@
         <button type="button" class="header-link header-lang-btn" data-lang="en" aria-pressed="false">ENG</button>
       </div>
       <button class="nav-mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-mobile-toggle>
-        <i data-feather="menu" aria-hidden="true"></i>
+        <i data-feather="menu" class="nav-mobile-icon nav-mobile-icon--menu" aria-hidden="true"></i>
+        <i data-feather="x" class="nav-mobile-icon nav-mobile-icon--close" aria-hidden="true"></i>
       </button>
       <a href="mailto:alanisqcruz@gmail.com" class="btn nav-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
         <i data-feather="mail" class="btn__icon" aria-hidden="true"></i>
@@ -51,6 +52,16 @@
     <a href="index.html#about" class="header-link" data-i18n="nav.about">Sobre mim</a>
     <a href="index.html#endorsements" class="header-link" data-i18n="nav.endorsements">Depoimentos</a>
     <a href="https://drive.google.com/file/d/1-nOFBVXisySN5F9yRfCReC_z6yYMDGhY/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="header-link" data-i18n="nav.resume">Currículo</a>
+    <div class="mobile-drawer-actions">
+      <div class="header-lang" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="header-link header-lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="header-link header-lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+      <a href="mailto:alanisqcruz@gmail.com" class="mobile-drawer-mail" data-copy-email="alanisqcruz@gmail.com" aria-label="Copiar e-mail alanisqcruz@gmail.com">
+        <i data-feather="mail" aria-hidden="true"></i>
+        <span class="nav-mail-label" data-i18n="nav.copy">Copiar?</span>
+      </a>
+    </div>
   </div>
 
   <main class="case-page--body20">

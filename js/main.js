@@ -270,7 +270,7 @@ function initMobileMenu() {
     toggle.setAttribute("aria-expanded", String(isOpen));
   });
 
-  drawer.querySelectorAll("a").forEach((link) => {
+  drawer.querySelectorAll("a:not([data-copy-email])").forEach((link) => {
     link.addEventListener("click", () => {
       drawer.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
