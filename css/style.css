@@ -19,7 +19,6 @@ html {
   -moz-osx-font-smoothing: grayscale;
   scrollbar-width: none;
   -ms-overflow-style: none;
-  overflow-x: clip;
 }
 
 html::-webkit-scrollbar,

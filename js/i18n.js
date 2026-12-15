@@ -19,6 +19,7 @@ window.PORTFOLIO_I18N = {
     "footer.linkedinDesc": "Vamos nos conectar!",
     "footer.resumeTitle": "Currículo",
     "footer.resumeDesc": "Ver meu resumo",
+    "links.resume": "https://drive.google.com/file/d/1-nOFBVXisySN5F9yRfCReC_z6yYMDGhY/view?usp=drivesdk",
 
     // Page Titles (<title>)
     "page.title.home": "Alanis Cruz | Product Designer",
@@ -291,6 +292,7 @@ window.PORTFOLIO_I18N = {
     "footer.linkedinDesc": "Let's connect!",
     "footer.resumeTitle": "Resume",
     "footer.resumeDesc": "View my resume",
+    "links.resume": "https://drive.google.com/file/d/1_WIWpBPvZNz_4gB0XWKRgY2hIiWC-zmk/view?usp=sharing",
 
     // Page Titles (<title>)
     "page.title.home": "Alanis Cruz | Product Designer",

@@ -431,6 +431,13 @@ function initLanguageSwitch() {
       }
     });
 
+    document.querySelectorAll("[data-i18n-href]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-href");
+      if (key && dict[key] !== undefined) {
+        el.setAttribute("href", dict[key]);
+      }
+    });
+
     const cursorLabel = document.querySelector(".case-cursor__label");
     if (cursorLabel && dict["cursor.viewCase"]) {
       cursorLabel.textContent = dict["cursor.viewCase"];
