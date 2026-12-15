@@ -1620,6 +1620,60 @@ button {
     line-height: 150%;
   }
 
+  .case-showcase-section {
+    padding-block: 32px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .case-showcase {
+    gap: 32px;
+  }
+
+  .case-showcase-head {
+    gap: 8px;
+  }
+
+  .case-showcase-title {
+    font-size: var(--type-h1-size);
+    line-height: 40px;
+  }
+
+  .case-showcase-subtitle {
+    font-size: var(--type-body-18-regular-size);
+    line-height: 150%;
+  }
+
+  .case-showcase-text {
+    gap: 16px;
+  }
+
+  .case-showcase-text h3 {
+    font-size: var(--type-h2-size);
+    line-height: 36px;
+  }
+
+  .case-showcase-text p {
+    font-size: var(--type-body-18-regular-size);
+    line-height: 150%;
+  }
+
+  .case-feature-media {
+    width: 100%;
+    height: 304px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .flutour-stage {
+    width: 730px;
+    max-width: none;
+    flex-shrink: 0;
+    transform-origin: top center;
+    transform: scale(0.49);
+  }
+
   .case-event-badge {
     text-align: left;
   }
@@ -1628,5 +1682,15 @@ button {
     flex-direction: column;
     align-items: stretch;
     text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .case-feature-media {
+    height: 270px;
+  }
+
+  .flutour-stage {
+    transform: scale(0.43);
   }
 }
